@@ -6,6 +6,7 @@ import pandas as pd
 SWIMS_CSV = "stanford_men_all_swims_2019_2026.csv"
 ROSTER_TXT = "curr_roster.txt"
 CSL_CSV = "csl_results.csv"
+MEET_LABELS_CSV = "meet_labels.csv"
 
 
 def load_roster(path: Path) -> list[str]:
@@ -13,12 +14,31 @@ def load_roster(path: Path) -> list[str]:
         return [line.strip() for line in f if line.strip()]
 
 
-def build_times(df: pd.DataFrame, course: str = "SCY") -> dict[str, dict[str, list[float]]]:
+def load_meet_labels(path: str = MEET_LABELS_CSV) -> dict[str, str]:
+    """Return {meet name: label}, label one of "taper", "in_season", "college_midseason_invite"."""
+    labels = pd.read_csv(path, encoding="utf-8-sig")
+    return dict(zip(labels["meet"].str.strip(), labels["label"]))
+
+
+def build_times(
+    df: pd.DataFrame, course: str = "SCY", exclude_labels: tuple[str, ...] = ("taper",)
+) -> dict[str, dict[str, list[float]]]:
     """Return {swimmer: {event: [times in seconds, oldest first]}} for one course.
 
     course: "SCY" (yards, NCAA season), "LCM" (long course meters), or "SCM".
     Mixing courses would put yard and meter times in the same list, so we pick one.
+    exclude_labels: drop swims from meets with these labels in meet_labels.csv
+    (default: taper meets, whose times are faster than in-season form).
+    Pass () to keep every swim.
     """
+    if exclude_labels:
+        labels = load_meet_labels()
+        meets = df["meet"].str.strip()
+        unlabeled = set(meets) - set(labels)
+        if unlabeled:
+            print(f"Warning: {len(unlabeled)} meets missing from {MEET_LABELS_CSV}, keeping their swims: "
+                  f"{sorted(unlabeled)[:5]}")
+        df = df[~meets.map(labels).isin(exclude_labels)]
     df = df[df["course"] == course].sort_values("date", kind="stable")
     times: dict[str, dict[str, list[float]]] = {}
     for (swimmer, event), group in df.groupby(["swimmer", "event"], sort=True):

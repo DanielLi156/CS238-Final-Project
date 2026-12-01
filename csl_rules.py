@@ -1,6 +1,7 @@
 """
 CSL rules (Season 1, Competition Format v7.1) encoded as data, plus:
   - score_race        : scores one race (place points, ties, jackpots, DSQ/DNS)
+  - score_race_batch  : the same rules, vectorised over many simulated races (NumPy)
   - jackpot_threshold : jackpot margin for an event
 
 Section numbers in comments refer to the CSL rules document.
@@ -13,6 +14,7 @@ from dataclasses import dataclass
 from enum import Enum
 from typing import Optional
 
+import numpy as np
 
 
 # ---------------------------------------------------------------------------
@@ -199,6 +201,59 @@ def score_race(entries: list[RaceEntry], table: list[int], threshold: float) -> 
     return pts
 
 
+def score_race_batch(teams: list[str], times: np.ndarray, table: list[int], threshold: float) -> np.ndarray:
+    """
+    score_race for many simulated races with the same entries, vectorised with NumPy.
+
+    teams: team of each entry (length n).
+    times: (n_sims, n) array of times; NaN = DNS / DNF / DSQ.
+    Returns an (n_sims, n) array of points: row i equals score_race on race i (same
+    rounding to 0.01 s, tie averaging, jackpots, DNS rules and tied-winner split).
+    """
+    t = np.round(np.asarray(times, dtype=float), 2)
+    n_sims, n = t.shape
+    fin = ~np.isnan(t)
+    alloc = np.array([table[p] if p < len(table) else 0 for p in range(n)], dtype=float)
+    cum = np.concatenate([[0.0], np.cumsum(alloc)])
+    team = np.unique(np.asarray(teams), return_inverse=True)[1]
+
+    # Place points with tie averaging: entry i takes places a..a+b-1, where a = finishers
+    # strictly faster and b = finishers with the same time (including itself)
+    ti, tj = t[:, :, None], t[:, None, :]
+    a = ((tj < ti) & fin[:, None, :]).sum(2)
+    b = ((tj == ti) & fin[:, None, :]).sum(2)
+    pts = np.where(fin, (cum[np.minimum(a + b, n)] - cum[np.minimum(a, n)]) / np.maximum(b, 1), 0.0)
+
+    n_fin = fin.sum(1)
+    win_time = np.where(n_fin > 0, np.nanmin(np.where(fin, t, np.inf), axis=1), np.nan)
+    winners = fin & (t == win_time[:, None])
+    rows = np.arange(n_sims)
+
+    def give_to_winners(j: int, amount: np.ndarray, applies: np.ndarray) -> np.ndarray:
+        """Split `amount` among winners from a team other than entry j's; returns where given."""
+        eligible = winners & (team != team[j])[None, :]
+        count = eligible.sum(1)
+        given = applies & (count > 0)
+        pts[:] += eligible * np.where(given, amount / np.maximum(count, 1), 0.0)[:, None]
+        return given
+
+    # Margin jackpots (winners are never victims, so the order doesn't matter)
+    for j in range(n):
+        victim = fin[:, j] & ~winners[:, j] & (t[:, j] - win_time >= threshold - 1e-9)
+        given = give_to_winners(j, pts[:, j].copy(), victim)
+        pts[given, j] = 0.0
+
+    # DNS / DNF / DSQ: k-th penalised entry (in entry order) takes place n_fin + k,
+    # always jackpotted to the winner (forfeited if the winner is a teammate)
+    k = np.cumsum(~fin, axis=1) - 1
+    for j in range(n):
+        penalised = ~fin[:, j] & (n_fin > 0)
+        place = np.minimum(n_fin + k[:, j], n - 1)
+        give_to_winners(j, np.where(penalised, alloc[place], 0.0), penalised)
+        pts[~fin[:, j], j] = 0.0
+    return pts
+
+
 # ---------------------------------------------------------------------------
 # Self-check
 # ---------------------------------------------------------------------------
@@ -223,5 +278,18 @@ if __name__ == "__main__":
     assert score_race(race, INDIVIDUAL_POINTS, 99) == [9 + 6, 7, 0]
     race[2].team = "A"
     assert score_race(race, INDIVIDUAL_POINTS, 99) == [9, 7, 0]
+
+    # score_race_batch must match score_race exactly: random races with coarse times
+    # (many ties), jackpots, DNS entries and repeated teams, all four point tables
+    rng = np.random.default_rng(0)
+    for table in (INDIVIDUAL_POINTS, RELAY_POINTS, [8, 6, 4, 2, 0, 0, 0, 0][:6], [4, 2]):
+        for n in (2, 5, 8):
+            teams = list(rng.choice(["A", "B", "C", "D"], n))
+            times = np.round(rng.normal(50, 1.5, (4000, n)), 1)
+            times[rng.random((4000, n)) < 0.08] = np.nan
+            batch = score_race_batch(teams, times, table, threshold=2.0)
+            for i in range(len(times)):
+                race = [RaceEntry(tm, j, None if np.isnan(x) else float(x)) for j, (tm, x) in enumerate(zip(teams, times[i]))]
+                assert np.allclose(batch[i], score_race(race, table, 2.0)), (teams, times[i], batch[i])
 
     print("All rule checks passed.")
