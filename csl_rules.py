@@ -123,6 +123,25 @@ SKINS_JACKPOT = {                        # 50-yard rounds, by selected stroke
     "fly": (1.29, 1.49),
 }
 SKINS_DEFAULT_STROKE = "fly"             # if the relay winner doesn't pick in 30 s (5.8.3)
+SKINS_STROKES = ("free", "back", "breast", "fly")   # chosen by the gender's 4x50 Free Relay winner
+
+
+# ---------------------------------------------------------------------------
+# Lineup submission and strategic substitutions
+# ---------------------------------------------------------------------------
+# UNVERIFIED ASSUMPTIONS: the rulebook text on these was not available (the SwimSwam rules
+# article is paywalled; the Virginia primer doesn't cover them). Confirmed publicly: the
+# relay winner picks the Skins stroke; 3 individual + 2 relay events per swimmer; Super
+# Skins counts as a relay; Skins counts toward nothing. Change these when checked.
+#   - Submitted before the meet: the individual events, both 4x50 Free Relays (legs and leg
+#     order) and both Super Skins relays (back / breast / fly / free legs).
+#   - Skins entrants: chosen live, after the stroke is known.
+#   - Strategic substitutions: up to MAX_STRATEGIC_SUBS per gender per meet, made after the
+#     Skins stroke is known, for any later event of that gender (individual events and
+#     Super Skins legs). The swimmer coming in must have room under the event limits (the
+#     swim counts toward them); the swimmer going out loses that swim.
+MAX_STRATEGIC_SUBS = 2
+SUBS_COUNT_TOWARD_LIMITS = True
 
 
 def jackpot_threshold(event: Event, skins_stroke: Optional[str] = None) -> float:
@@ -227,30 +246,31 @@ def score_race_batch(teams: list[str], times: np.ndarray, table: list[int], thre
     n_fin = fin.sum(1)
     win_time = np.where(n_fin > 0, np.nanmin(np.where(fin, t, np.inf), axis=1), np.nan)
     winners = fin & (t == win_time[:, None])
-    rows = np.arange(n_sims)
 
-    def give_to_winners(j: int, amount: np.ndarray, applies: np.ndarray) -> np.ndarray:
-        """Split `amount` among winners from a team other than entry j's; returns where given."""
-        eligible = winners & (team != team[j])[None, :]
-        count = eligible.sum(1)
+    # eligible[s, j, w]: winner w can take entry j's points (w is a winner from another team)
+    eligible = winners[:, None, :] & (team[:, None] != team[None, :])[None, :, :]
+    count = eligible.sum(2)  # (n_sims, n): eligible winners for each victim
+
+    def transfer(amount: np.ndarray, applies: np.ndarray) -> np.ndarray:
+        """Split amount[s, j] among j's eligible winners where applies[s, j]; returns where given."""
         given = applies & (count > 0)
-        pts[:] += eligible * np.where(given, amount / np.maximum(count, 1), 0.0)[:, None]
+        share = np.where(given, amount / np.maximum(count, 1), 0.0)
+        pts[:] += np.einsum("sjw,sj->sw", eligible, share)
         return given
 
-    # Margin jackpots (winners are never victims, so the order doesn't matter)
-    for j in range(n):
-        victim = fin[:, j] & ~winners[:, j] & (t[:, j] - win_time >= threshold - 1e-9)
-        given = give_to_winners(j, pts[:, j].copy(), victim)
-        pts[given, j] = 0.0
+    # Margin jackpots: all victims at once (winners are never victims and only winners
+    # receive points, so each victim's points are its place points)
+    victim = fin & ~winners & (t - win_time[:, None] >= threshold - 1e-9)
+    given = transfer(pts.copy(), victim)
+    pts[given] = 0.0
 
     # DNS / DNF / DSQ: k-th penalised entry (in entry order) takes place n_fin + k,
     # always jackpotted to the winner (forfeited if the winner is a teammate)
     k = np.cumsum(~fin, axis=1) - 1
-    for j in range(n):
-        penalised = ~fin[:, j] & (n_fin > 0)
-        place = np.minimum(n_fin + k[:, j], n - 1)
-        give_to_winners(j, np.where(penalised, alloc[place], 0.0), penalised)
-        pts[~fin[:, j], j] = 0.0
+    penalised = ~fin & (n_fin > 0)[:, None]
+    place = np.minimum(n_fin[:, None] + k, n - 1)
+    transfer(np.where(penalised, alloc[place], 0.0), penalised)
+    pts[~fin] = 0.0
     return pts
 
 

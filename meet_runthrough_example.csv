@@ -1,0 +1,433 @@
+match,draw,skins_stroke,event,round,place,team,swimmer,time,points,fatigue
+csl_match_3,14,back,200 Back,,1,California,Humberto Najera,100.58,12.0,
+csl_match_3,14,back,200 Back,,2,Stanford,Ray Liu,100.91,7.0,0.0
+csl_match_3,14,back,200 Back,,3,California,William Stanton,101.43,6.0,
+csl_match_3,14,back,200 Back,,4,Ohio State,Cornelius Jahn,102.49,5.0,
+csl_match_3,14,back,200 Back,,5,Stanford,Ethan Ekk,103.05,4.0,0.0
+csl_match_3,14,back,200 Back,,6,Auburn,Ivan Tarasov,103.83,3.0,
+csl_match_3,14,back,200 Back,,7,Ohio State,Rayburn Kohl,107.08,0.0,
+csl_match_3,14,back,200 Back,,8,Auburn,Sebestyen Papp,107.75,0.0,
+csl_match_3,14,back,200 Breast,,1,Stanford,Daniel Li,109.57,12.0,0.0
+csl_match_3,14,back,200 Breast,,2,California,Yamato Okadome,111.51,7.0,
+csl_match_3,14,back,200 Breast,,3,Stanford,Evangelos Efrai NTOUMAS,112.03,6.0,0.0
+csl_match_3,14,back,200 Breast,,4,California,Zachary Tan,115.25,5.0,
+csl_match_3,14,back,200 Breast,,5,Ohio State,Ahmed Ismail,116.95,4.0,
+csl_match_3,14,back,200 Breast,,6,Auburn,Alexey Glivinskiy,117.22,3.0,
+csl_match_3,14,back,200 Breast,,7,Auburn,Maston Ballew,118.31,0.0,
+csl_match_3,14,back,200 Breast,,8,Ohio State,Shmuel Vaisburg,122.15,0.0,
+csl_match_3,14,back,500 Free,,1,California,Ryan Erisman,243.52,15.0,
+csl_match_3,14,back,500 Free,,2,Stanford,Sander Kiær Sørensen,250.69,7.0,0.0
+csl_match_3,14,back,500 Free,,3,Stanford,Ethan Ekk,253.97,6.0,0.011
+csl_match_3,14,back,500 Free,,4,California,Jackson Jones,254.43,5.0,
+csl_match_3,14,back,500 Free,,5,Auburn,Daniel Krichevsky,257.47,4.0,
+csl_match_3,14,back,500 Free,,6,Ohio State,Jordi Vilchez,260.04,0.0,
+csl_match_3,14,back,500 Free,,7,Auburn,Maston Ballew,268.59,0.0,
+csl_match_3,14,back,500 Free,,8,Ohio State,TJ Frost,269.0,0.0,
+csl_match_3,14,back,4x50 Free Relay,,1,Stanford,A: Tan-Foucu-Kravchenko-Harrington,74.35,24.0,0.0
+csl_match_3,14,back,4x50 Free Relay,,2,Auburn,Russ-Gama-Rice-Hamilton,76.07,14.0,
+csl_match_3,14,back,4x50 Free Relay,,3,Ohio State,Klinge-Weeks-Robinson-Ismail,76.33,11.0,
+csl_match_3,14,back,4x50 Free Relay,,4,California,Battaglini-Wrede-Arkhangelskiy-Ragland,76.33,11.0,
+csl_match_3,14,back,4x50 Free Relay,,5,California,Mazellier-Smelzer-Quarles-Jones,76.5,8.0,
+csl_match_3,14,back,4x50 Free Relay,,6,Stanford,B: Wiener-Zhao-Li-Sørensen,78.73,6.0,0.023
+csl_match_3,14,back,4x50 Free Relay,,7,Ohio State,Hanson-Hickok-Roth-Reniewicki,80.66,0.0,
+csl_match_3,14,back,4x50 Free Relay,,8,Auburn,Papp-Zivanovic-Carvalho-Ballew,80.83,0.0,
+csl_match_3,14,back,200 Fly,,1,California,Ryan Erisman,101.77,12.0,
+csl_match_3,14,back,200 Fly,,2,Stanford,Gibson Holmes,102.94,7.0,0.0
+csl_match_3,14,back,200 Fly,,3,Auburn,Luke Bedsole,103.55,6.0,
+csl_match_3,14,back,200 Fly,,4,California,Casper Puggaard,103.94,5.0,
+csl_match_3,14,back,200 Fly,,5,Stanford,Henry McFadden,104.27,4.0,0.0
+csl_match_3,14,back,200 Fly,,6,Ohio State,Jordi Vilchez,105.93,3.0,
+csl_match_3,14,back,200 Fly,,7,Ohio State,Mattaus Rammel,109.17,0.0,
+csl_match_3,14,back,200 Fly,,8,Auburn,Bradford Johnson,110.52,0.0,
+csl_match_3,14,back,100 IM,,1,Auburn,Gabriel Machuco,47.25,12.0,
+csl_match_3,14,back,100 IM,,2,Auburn,Alexey Glivinskiy,48.75,7.0,
+csl_match_3,14,back,100 IM,,3,California,William Stanton,48.96,6.0,
+csl_match_3,14,back,100 IM,,4,California,Jordan Ragland,49.34,5.0,
+csl_match_3,14,back,100 IM,,5,Ohio State,Matthew Klinge,49.41,4.0,
+csl_match_3,14,back,100 IM,,6,Stanford,Omer Wiener,49.6,3.0,0.006
+csl_match_3,14,back,100 IM,,7,Ohio State,Austin Hickok,51.15,0.0,
+csl_match_3,14,back,100 IM,,8,Stanford,Gibson Holmes,51.26,0.0,0.017
+csl_match_3,14,back,100 Back,,1,California,Michel Arkhangelskiy,45.29,10.0,
+csl_match_3,14,back,100 Back,,2,California,Albert Smelzer,46.27,7.0,
+csl_match_3,14,back,100 Back,,3,Stanford,Omer Wiener,46.8,6.0,0.018
+csl_match_3,14,back,100 Back,,4,Auburn,Ivan Tarasov,47.33,5.0,
+csl_match_3,14,back,100 Back,,5,Stanford,Ethan Ekk,47.53,4.0,0.016
+csl_match_3,14,back,100 Back,,6,Ohio State,Cornelius Jahn,47.58,3.0,
+csl_match_3,14,back,100 Back,,7,Ohio State,Joseph Roth,47.9,2.0,
+csl_match_3,14,back,100 Back,,8,Auburn,Sebestyen Papp,48.48,0.0,
+csl_match_3,14,back,100 Free,,1,Stanford,Sander Kiær Sørensen,42.21,12.0,0.014
+csl_match_3,14,back,100 Free,,2,California,Martin Wrede,42.88,7.0,
+csl_match_3,14,back,100 Free,,3,Auburn,Michael Rice,43.1,6.0,
+csl_match_3,14,back,100 Free,,4,Auburn,Daniel Krichevsky,43.41,5.0,
+csl_match_3,14,back,100 Free,,5,California,Nans Mazellier,43.51,4.0,
+csl_match_3,14,back,100 Free,,6,Stanford,Henry McFadden,44.19,3.0,0.011
+csl_match_3,14,back,100 Free,,7,Ohio State,Michael Robinson,44.72,0.0,
+csl_match_3,14,back,100 Free,,8,Ohio State,Ethan Reniewicki,45.14,0.0,
+csl_match_3,14,back,Skins 50 Back,1,1,Stanford,Ethan Harrington,21.33,11.0,0.0026
+csl_match_3,14,back,Skins 50 Back,1,2,California,Casper Puggaard,21.43,7.0,
+csl_match_3,14,back,Skins 50 Back,1,3,California,Michel Arkhangelskiy,21.81,6.0,
+csl_match_3,14,back,Skins 50 Back,1,4,Ohio State,Joseph Roth,22.17,5.0,
+csl_match_3,14,back,Skins 50 Back,1,5,Ohio State,Cornelius Jahn,22.55,4.0,
+csl_match_3,14,back,Skins 50 Back,1,6,Auburn,Ivan Tarasov,22.66,3.0,
+csl_match_3,14,back,Skins 50 Back,1,7,Auburn,Sebestyen Papp,22.92,0.0,
+csl_match_3,14,back,Skins 50 Back,1,8,Stanford,Ethan Ekk,23.01,1.0,0.0148
+csl_match_3,14,back,Skins 50 Back,2,1,Stanford,Ethan Harrington,21.21,21.0,0.0118
+csl_match_3,14,back,Skins 50 Back,2,2,California,Casper Puggaard,21.81,7.0,
+csl_match_3,14,back,Skins 50 Back,2,3,California,Michel Arkhangelskiy,22.09,6.0,
+csl_match_3,14,back,Skins 50 Back,2,4,Ohio State,Cornelius Jahn,22.7,0.0,
+csl_match_3,14,back,Skins 50 Back,2,5,Auburn,Ivan Tarasov,22.94,0.0,
+csl_match_3,14,back,Skins 50 Back,2,6,Ohio State,Joseph Roth,23.45,0.0,
+csl_match_3,14,back,Skins 50 Back,3,1,Stanford,Ethan Harrington,21.39,14.0,0.0199
+csl_match_3,14,back,Skins 50 Back,3,2,California,Michel Arkhangelskiy,22.39,7.0,
+csl_match_3,14,back,Skins 50 Back,3,3,Ohio State,Cornelius Jahn,22.46,6.0,
+csl_match_3,14,back,Skins 50 Back,3,4,California,Casper Puggaard,22.84,0.0,
+csl_match_3,14,back,Skins 50 Back,4,1,Stanford,Ethan Harrington,21.35,9.0,0.0272
+csl_match_3,14,back,Skins 50 Back,4,2,California,Michel Arkhangelskiy,21.97,7.0,
+csl_match_3,14,back,200 IM,,1,Auburn,Gabriel Machuco,102.39,12.0,
+csl_match_3,14,back,200 IM,,2,California,William Stanton,103.51,7.0,
+csl_match_3,14,back,200 IM,,3,Stanford,Jason Zhao,103.8,6.0,0.001
+csl_match_3,14,back,200 IM,,4,Stanford,Omer Wiener,104.9,5.0,0.009
+csl_match_3,14,back,200 IM,,5,Auburn,Alexey Glivinskiy,107.59,4.0,
+csl_match_3,14,back,200 IM,,6,California,Humberto Najera,108.88,3.0,
+csl_match_3,14,back,200 IM,,7,Ohio State,TJ Frost,110.95,0.0,
+csl_match_3,14,back,200 IM,,8,Ohio State,Jordi Vilchez,111.62,0.0,
+csl_match_3,14,back,100 Breast,,1,Stanford,Evangelos Efrai NTOUMAS,50.32,12.0,0.001
+csl_match_3,14,back,100 Breast,,2,Stanford,Daniel Li,51.36,7.0,0.002
+csl_match_3,14,back,100 Breast,,3,California,Yamato Okadome,52.62,6.0,
+csl_match_3,14,back,100 Breast,,4,California,Zachary Tan,53.28,5.0,
+csl_match_3,14,back,100 Breast,,5,Auburn,Kaua Carvalho,53.32,4.0,
+csl_match_3,14,back,100 Breast,,6,Auburn,Uros Zivanovic,53.98,3.0,
+csl_match_3,14,back,100 Breast,,7,Ohio State,Ahmed Ismail,54.59,0.0,
+csl_match_3,14,back,100 Breast,,8,Ohio State,Shmuel Vaisburg,55.92,0.0,
+csl_match_3,14,back,50 Free,,1,Auburn,William Russ,19.1,10.0,
+csl_match_3,14,back,50 Free,,2,Stanford,Ethan Harrington,19.35,7.0,0.02
+csl_match_3,14,back,50 Free,,3,Auburn,Michael Rice,19.54,6.0,
+csl_match_3,14,back,50 Free,,4,Stanford,Jonathan Tan,19.64,5.0,0.001
+csl_match_3,14,back,50 Free,,5,California,Lucca Battaglini,19.85,4.0,
+csl_match_3,14,back,50 Free,,6,Ohio State,Phillip Weeks,20.11,3.0,
+csl_match_3,14,back,50 Free,,7,California,Martin Wrede,20.17,2.0,
+csl_match_3,14,back,50 Free,,8,Ohio State,Michael Robinson,20.21,0.0,
+csl_match_3,14,back,100 Fly,,1,California,Casper Puggaard,45.76,9.0,
+csl_match_3,14,back,100 Fly,,2,Stanford,Gibson Holmes,46.46,7.0,0.004
+csl_match_3,14,back,100 Fly,,3,Auburn,Matthew Hamilton,46.53,6.0,
+csl_match_3,14,back,100 Fly,,4,Auburn,Bradford Johnson,46.64,5.0,
+csl_match_3,14,back,100 Fly,,5,California,Samuel Quarles,46.69,4.0,
+csl_match_3,14,back,100 Fly,,6,Ohio State,Matthew Klinge,47.19,3.0,
+csl_match_3,14,back,100 Fly,,7,Stanford,Jonathan Tan,47.36,2.0,0.01
+csl_match_3,14,back,100 Fly,,8,Ohio State,Mattaus Rammel,48.38,1.0,
+csl_match_3,14,back,200 Free,,1,Stanford,Sander Kiær Sørensen,89.34,15.0,0.004
+csl_match_3,14,back,200 Free,,2,California,Ryan Erisman,91.63,7.0,
+csl_match_3,14,back,200 Free,,3,Stanford,Henry McFadden,93.73,6.0,0.004
+csl_match_3,14,back,200 Free,,4,California,Jackson Jones,93.78,5.0,
+csl_match_3,14,back,200 Free,,5,Auburn,Daniel Krichevsky,93.82,4.0,
+csl_match_3,14,back,200 Free,,6,Ohio State,Cornelius Jahn,95.58,0.0,
+csl_match_3,14,back,200 Free,,7,Auburn,Gabriel Machuco,95.66,0.0,
+csl_match_3,14,back,200 Free,,8,Ohio State,Rayburn Kohl,99.46,0.0,
+csl_match_3,14,back,Super Skins,1,1,Stanford,B: Harrington-NTOUMAS-Sørensen-Foucu,82.85,20.0,0.012
+csl_match_3,14,back,Super Skins,1,2,Stanford,A: Wiener-Li-Stanislaus-Tan,84.7,14.0,0.009
+csl_match_3,14,back,Super Skins,1,3,California,A: Battaglini-Okadome-Arkhangelskiy-Wrede,85.85,12.0,
+csl_match_3,14,back,Super Skins,1,4,Auburn,A: Papp-Zivanovic-Johnson-Russ,85.92,10.0,
+csl_match_3,14,back,Super Skins,1,5,California,B: Stanton-Tan-Puggaard-Smelzer,86.41,8.0,
+csl_match_3,14,back,Super Skins,1,6,Ohio State,A: Roth-Ismail-Weeks-Klinge,87.16,6.0,
+csl_match_3,14,back,Super Skins,1,7,Auburn,B: Tarasov-Carvalho-Hamilton-Rice,87.24,4.0,
+csl_match_3,14,back,Super Skins,1,8,Ohio State,B: Kohl-Frost-Rammel-Hanson,91.72,0.0,
+csl_match_3,14,back,Super Skins,2,1,Stanford,B: Harrington-NTOUMAS-Sørensen-Foucu,84.74,18.0,0.019
+csl_match_3,14,back,Super Skins,2,2,California,A: Battaglini-Okadome-Arkhangelskiy-Wrede,85.5,14.0,
+csl_match_3,14,back,Super Skins,2,3,Stanford,A: Wiener-Li-Stanislaus-Tan,85.98,12.0,0.017
+csl_match_3,14,back,Super Skins,2,4,Auburn,A: Papp-Zivanovic-Johnson-Russ,87.25,10.0,
+csl_match_3,14,back,Super Skins,2,5,Ohio State,A: Roth-Ismail-Weeks-Klinge,87.86,8.0,
+csl_match_3,14,back,Super Skins,2,6,California,B: Stanton-Tan-Puggaard-Smelzer,88.79,6.0,
+csl_match_3,14,back,Super Skins,3,1,Stanford,A: Wiener-Li-Stanislaus-Tan,85.88,18.0,0.023
+csl_match_3,14,back,Super Skins,3,2,Stanford,B: Harrington-NTOUMAS-Sørensen-Foucu,85.91,14.0,0.025
+csl_match_3,14,back,Super Skins,3,3,California,A: Battaglini-Okadome-Arkhangelskiy-Wrede,88.45,12.0,
+csl_match_3,14,back,Super Skins,3,4,Auburn,A: Papp-Zivanovic-Johnson-Russ,89.83,10.0,
+csl_match_3,14,back,Super Skins,4,1,Stanford,B: Harrington-NTOUMAS-Sørensen-Foucu,85.83,18.0,0.031
+csl_match_3,14,back,Super Skins,4,2,Stanford,A: Wiener-Li-Stanislaus-Tan,86.55,14.0,0.029
+csl_match_5,230,breast,200 Back,,1,Stanford,Ethan Ekk,95.48,10.0,0.0
+csl_match_5,230,breast,200 Back,,2,NC State,Daniel Diehl,98.52,7.0,
+csl_match_5,230,breast,200 Back,,3,Indiana,Miroslav Knedla,99.7,6.0,
+csl_match_5,230,breast,200 Back,,4,Indiana,Raekwon Noel,100.11,5.0,
+csl_match_5,230,breast,200 Back,,5,California,Humberto Najera,101.18,4.0,
+csl_match_5,230,breast,200 Back,,6,NC State,Gavin Keogh,101.53,3.0,
+csl_match_5,230,breast,200 Back,,7,Stanford,Davi Carvalho,102.16,2.0,0.0
+csl_match_5,230,breast,200 Back,,8,California,William Stanton,103.49,0.0,
+csl_match_5,230,breast,200 Breast,,1,Indiana,Joshua Bey,110.82,10.0,
+csl_match_5,230,breast,200 Breast,,2,Indiana,Noah Cakir,111.92,7.0,
+csl_match_5,230,breast,200 Breast,,3,California,Yamato Okadome,112.17,6.0,
+csl_match_5,230,breast,200 Breast,,4,Stanford,Daniel Li,113.51,5.0,0.0
+csl_match_5,230,breast,200 Breast,,5,NC State,Jan Gajda,113.89,4.0,
+csl_match_5,230,breast,200 Breast,,6,California,Zachary Tan,116.95,3.0,
+csl_match_5,230,breast,200 Breast,,7,NC State,Simon Bermudez,118.98,2.0,
+csl_match_5,230,breast,200 Breast,,8,Stanford,Evangelos Efrai NTOUMAS,120.23,0.0,0.0
+csl_match_5,230,breast,500 Free,,1,Stanford,Sander Kiær Sørensen,249.44,9.0,0.0
+csl_match_5,230,breast,500 Free,,2,NC State,Mikolaj Filipiak,253.9,7.0,
+csl_match_5,230,breast,500 Free,,3,Stanford,Ethan Ekk,255.42,6.0,0.011
+csl_match_5,230,breast,500 Free,,4,NC State,Max Carlsen,255.65,5.0,
+csl_match_5,230,breast,500 Free,,5,California,Jackson Jones,255.73,4.0,
+csl_match_5,230,breast,500 Free,,6,Indiana,William McDonald,261.94,3.0,
+csl_match_5,230,breast,500 Free,,7,Indiana,Gabriel Manteufel,263.03,2.0,
+csl_match_5,230,breast,500 Free,,8,California,Tim Wu,263.37,1.0,
+csl_match_5,230,breast,4x50 Free Relay,,1,California,Battaglini-Arkhangelskiy-Smelzer-Wrede,75.17,18.0,
+csl_match_5,230,breast,4x50 Free Relay,,2,Stanford,A: Harrington-McFadden-Wiener-Tan,75.76,14.0,0.0
+csl_match_5,230,breast,4x50 Free Relay,,3,NC State,Winkler-Fox-Walker-McCarty,76.79,12.0,
+csl_match_5,230,breast,4x50 Free Relay,,4,Indiana,McDonald-Lee-Smiley-Knedla,77.67,10.0,
+csl_match_5,230,breast,4x50 Free Relay,,5,Indiana,Engelstad-Carlbaum-Wolf-McDonald,77.81,8.0,
+csl_match_5,230,breast,4x50 Free Relay,,6,California,Mazellier-Brown-Thumann-Jones,78.12,6.0,
+csl_match_5,230,breast,4x50 Free Relay,,7,NC State,Aleksenko-Keogh-Carlsen-Filipiak,79.65,4.0,
+csl_match_5,230,breast,4x50 Free Relay,,8,Stanford,B: Li-Sørensen-Stanislaus-Zhao,80.36,2.0,0.023
+csl_match_5,230,breast,200 Fly,,1,Stanford,Henry McFadden,100.62,10.0,0.008
+csl_match_5,230,breast,200 Fly,,2,Indiana,Raekwon Noel,101.46,7.0,
+csl_match_5,230,breast,200 Fly,,3,California,Casper Puggaard,102.34,6.0,
+csl_match_5,230,breast,200 Fly,,4,NC State,Alan Vergine,102.36,5.0,
+csl_match_5,230,breast,200 Fly,,5,Stanford,Gibson Holmes,104.16,4.0,0.0
+csl_match_5,230,breast,200 Fly,,6,NC State,Max Buff,104.64,3.0,
+csl_match_5,230,breast,200 Fly,,7,Indiana,Thomas Powers-Hammond,104.67,2.0,
+csl_match_5,230,breast,200 Fly,,8,California,Tim Wu,110.01,0.0,
+csl_match_5,230,breast,100 IM,,1,NC State,Kaii Winkler,45.94,12.0,
+csl_match_5,230,breast,100 IM,,2,Indiana,Owen McDonald,47.04,7.0,
+csl_match_5,230,breast,100 IM,,3,Indiana,Toby Barnett,47.89,6.0,
+csl_match_5,230,breast,100 IM,,4,California,William Stanton,48.02,5.0,
+csl_match_5,230,breast,100 IM,,5,NC State,Simon Bermudez,48.53,4.0,
+csl_match_5,230,breast,100 IM,,6,California,Yamato Okadome,49.0,3.0,
+csl_match_5,230,breast,100 IM,,7,Stanford,Omer Wiener,49.59,0.0,0.007
+csl_match_5,230,breast,100 IM,,8,Stanford,Sander Kiær Sørensen,50.49,0.0,0.021
+csl_match_5,230,breast,100 Back,,1,Indiana,Miroslav Knedla,45.0,9.0,
+csl_match_5,230,breast,100 Back,,2,Stanford,Finn Harland,45.29,7.0,0.0
+csl_match_5,230,breast,100 Back,,3,California,Michel Arkhangelskiy,45.68,6.0,
+csl_match_5,230,breast,100 Back,,4,Indiana,Raekwon Noel,45.92,5.0,
+csl_match_5,230,breast,100 Back,,5,NC State,Isaiah Aleksenko,46.11,4.0,
+csl_match_5,230,breast,100 Back,,6,California,Albert Smelzer,46.21,3.0,
+csl_match_5,230,breast,100 Back,,7,Stanford,Ethan Ekk,46.87,2.0,0.016
+csl_match_5,230,breast,100 Back,,8,NC State,Gavin Keogh,47.45,1.0,
+csl_match_5,230,breast,100 Free,,1,NC State,Quintin McCarty,41.49,10.0,
+csl_match_5,230,breast,100 Free,,2,Indiana,Vidar Carlbaum,42.27,7.0,
+csl_match_5,230,breast,100 Free,,3,California,Lucca Battaglini,42.48,6.0,
+csl_match_5,230,breast,100 Free,,4,NC State,Douglas Walker,42.57,5.0,
+csl_match_5,230,breast,100 Free,,5,California,Nans Mazellier,42.81,4.0,
+csl_match_5,230,breast,100 Free,,6,Stanford,Henry McFadden,43.07,3.0,0.016
+csl_match_5,230,breast,100 Free,,7,Stanford,Nathan Foucu,43.71,2.0,0.0
+csl_match_5,230,breast,100 Free,,8,Indiana,Dylan Smiley,43.88,0.0,
+csl_match_5,230,breast,Skins 50 Breast,1,1,California,Yamato Okadome,23.8,9.0,
+csl_match_5,230,breast,Skins 50 Breast,1,2,NC State,Jan Gajda,24.11,7.0,
+csl_match_5,230,breast,Skins 50 Breast,1,3,Stanford,Daniel Li,24.42,6.0,0.005
+csl_match_5,230,breast,Skins 50 Breast,1,4,California,Zachary Tan,24.48,5.0,
+csl_match_5,230,breast,Skins 50 Breast,1,5,Indiana,Toby Barnett,24.62,4.0,
+csl_match_5,230,breast,Skins 50 Breast,1,6,Stanford,Evangelos Efrai NTOUMAS,24.88,3.0,0.0025
+csl_match_5,230,breast,Skins 50 Breast,1,7,Indiana,Noah Cakir,25.0,2.0,
+csl_match_5,230,breast,Skins 50 Breast,1,8,NC State,Nusrat Allahverdi,25.03,1.0,
+csl_match_5,230,breast,Skins 50 Breast,2,1,California,Yamato Okadome,24.46,9.0,
+csl_match_5,230,breast,Skins 50 Breast,2,2,Stanford,Daniel Li,24.58,6.5,0.0139
+csl_match_5,230,breast,Skins 50 Breast,2,3,California,Zachary Tan,24.58,6.5,
+csl_match_5,230,breast,Skins 50 Breast,2,4,Stanford,Evangelos Efrai NTOUMAS,24.79,5.0,0.0116
+csl_match_5,230,breast,Skins 50 Breast,2,5,NC State,Jan Gajda,24.89,4.0,
+csl_match_5,230,breast,Skins 50 Breast,2,6,Indiana,Toby Barnett,24.96,3.0,
+csl_match_5,230,breast,Skins 50 Breast,3,1,Stanford,Evangelos Efrai NTOUMAS,24.11,9.0,0.0198
+csl_match_5,230,breast,Skins 50 Breast,3,2,California,Yamato Okadome,24.16,7.0,
+csl_match_5,230,breast,Skins 50 Breast,3,3,California,Zachary Tan,25.01,6.0,
+csl_match_5,230,breast,Skins 50 Breast,3,4,Stanford,Daniel Li,25.28,5.0,0.0218
+csl_match_5,230,breast,Skins 50 Breast,4,1,California,Yamato Okadome,24.45,9.0,
+csl_match_5,230,breast,Skins 50 Breast,4,2,Stanford,Evangelos Efrai NTOUMAS,25.68,7.0,0.0271
+csl_match_5,230,breast,200 IM,,1,Stanford,Omer Wiener,102.3,9.0,0.005
+csl_match_5,230,breast,200 IM,,2,Indiana,Owen McDonald,102.93,7.0,
+csl_match_5,230,breast,200 IM,,3,NC State,Simon Bermudez,104.68,6.0,
+csl_match_5,230,breast,200 IM,,4,NC State,Daniel Diehl,105.27,5.0,
+csl_match_5,230,breast,200 IM,,5,Indiana,Joshua Bey,105.54,4.0,
+csl_match_5,230,breast,200 IM,,6,California,William Stanton,105.95,3.0,
+csl_match_5,230,breast,200 IM,,7,California,Tim Wu,106.3,2.0,
+csl_match_5,230,breast,200 IM,,8,Stanford,Jason Zhao,107.84,1.0,0.001
+csl_match_5,230,breast,100 Breast,,1,California,Yamato Okadome,51.79,10.0,
+csl_match_5,230,breast,100 Breast,,2,Indiana,Noah Cakir,52.3,7.0,
+csl_match_5,230,breast,100 Breast,,3,Indiana,Toby Barnett,52.51,6.0,
+csl_match_5,230,breast,100 Breast,,4,NC State,Jan Gajda,52.78,5.0,
+csl_match_5,230,breast,100 Breast,,5,California,Zachary Tan,53.26,4.0,
+csl_match_5,230,breast,100 Breast,,6,NC State,Nusrat Allahverdi,53.51,3.0,
+csl_match_5,230,breast,100 Breast,,7,Stanford,Daniel Li,55.04,2.0,0.025
+csl_match_5,230,breast,100 Breast,,8,Stanford,Omer Wiener,57.29,0.0,0.02
+csl_match_5,230,breast,50 Free,,1,Stanford,Jonathan Tan,19.1,12.0,0.001
+csl_match_5,230,breast,50 Free,,2,NC State,Quintin McCarty,19.24,7.0,
+csl_match_5,230,breast,50 Free,,3,California,Martin Wrede,19.38,6.0,
+csl_match_5,230,breast,50 Free,,4,NC State,Jerry Fox,19.68,5.0,
+csl_match_5,230,breast,50 Free,,5,California,Lucca Battaglini,19.79,4.0,
+csl_match_5,230,breast,50 Free,,6,Stanford,Ethan Harrington,20.12,3.0,0.001
+csl_match_5,230,breast,50 Free,,7,Indiana,Dylan Smiley,20.2,0.0,
+csl_match_5,230,breast,50 Free,,8,Indiana,Mikkel Lee,20.63,0.0,
+csl_match_5,230,breast,100 Fly,,1,NC State,Kaii Winkler,45.17,9.0,
+csl_match_5,230,breast,100 Fly,,2,NC State,Isaiah Aleksenko,45.79,7.0,
+csl_match_5,230,breast,100 Fly,,3,California,Casper Puggaard,45.8,6.0,
+csl_match_5,230,breast,100 Fly,,4,Stanford,Jonathan Tan,45.88,5.0,0.01
+csl_match_5,230,breast,100 Fly,,5,California,Jack Brown,46.43,4.0,
+csl_match_5,230,breast,100 Fly,,6,Stanford,Gibson Holmes,46.64,3.0,0.002
+csl_match_5,230,breast,100 Fly,,7,Indiana,Thomas Powers-Hammond,46.69,2.0,
+csl_match_5,230,breast,100 Fly,,8,Indiana,Owen McDonald,47.16,1.0,
+csl_match_5,230,breast,200 Free,,1,Stanford,Henry McFadden,92.1,12.0,0.004
+csl_match_5,230,breast,200 Free,,2,California,Jackson Jones,92.14,7.0,
+csl_match_5,230,breast,200 Free,,3,Indiana,William McDonald,93.78,6.0,
+csl_match_5,230,breast,200 Free,,4,NC State,Max Carlsen,94.99,5.0,
+csl_match_5,230,breast,200 Free,,5,Stanford,Jason Zhao,95.33,4.0,0.01
+csl_match_5,230,breast,200 Free,,6,Indiana,Joshua Bey,95.54,3.0,
+csl_match_5,230,breast,200 Free,,7,California,Nans Mazellier,97.47,0.0,
+csl_match_5,230,breast,200 Free,,8,NC State,Daniel Diehl,101.37,0.0,
+csl_match_5,230,breast,Super Skins,1,1,Stanford,B: Carvalho-NTOUMAS-Holmes-Tan,84.71,18.0,0.009
+csl_match_5,230,breast,Super Skins,1,2,California,B: Stanton-Tan-Brown-Wrede,84.97,14.0,
+csl_match_5,230,breast,Super Skins,1,3,Indiana,A: Knedla-Cakir-McDonald-Lee,84.98,12.0,
+csl_match_5,230,breast,Super Skins,1,4,Stanford,A: Harland-Li-Harrington-McFadden,85.07,10.0,0.012
+csl_match_5,230,breast,Super Skins,1,5,NC State,A: McCarty-Gajda-Winkler-Fox,85.33,8.0,
+csl_match_5,230,breast,Super Skins,1,6,California,A: Arkhangelskiy-Okadome-Puggaard-Battaglini,85.53,6.0,
+csl_match_5,230,breast,Super Skins,1,7,NC State,B: Aleksenko-Allahverdi-Vergine-Walker,86.59,4.0,
+csl_match_5,230,breast,Super Skins,1,8,Indiana,B: Noel-Wolf-Powers-Hammond-Carlbaum,87.39,2.0,
+csl_match_5,230,breast,Super Skins,2,1,NC State,A: McCarty-Gajda-Winkler-Fox,84.69,18.0,
+csl_match_5,230,breast,Super Skins,2,2,Stanford,B: Carvalho-NTOUMAS-Holmes-Tan,84.82,14.0,0.017
+csl_match_5,230,breast,Super Skins,2,3,Stanford,A: Harland-Li-Harrington-McFadden,86.03,12.0,0.019
+csl_match_5,230,breast,Super Skins,2,4,California,A: Arkhangelskiy-Okadome-Puggaard-Battaglini,86.15,10.0,
+csl_match_5,230,breast,Super Skins,2,5,California,B: Stanton-Tan-Brown-Wrede,87.55,8.0,
+csl_match_5,230,breast,Super Skins,2,6,Indiana,A: Knedla-Cakir-McDonald-Lee,87.97,6.0,
+csl_match_5,230,breast,Super Skins,3,1,NC State,A: McCarty-Gajda-Winkler-Fox,85.17,18.0,
+csl_match_5,230,breast,Super Skins,3,2,Stanford,B: Carvalho-NTOUMAS-Holmes-Tan,85.93,14.0,0.023
+csl_match_5,230,breast,Super Skins,3,3,Stanford,A: Harland-Li-Harrington-McFadden,86.77,12.0,0.025
+csl_match_5,230,breast,Super Skins,3,4,California,A: Arkhangelskiy-Okadome-Puggaard-Battaglini,87.5,10.0,
+csl_match_5,230,breast,Super Skins,4,1,Stanford,B: Carvalho-NTOUMAS-Holmes-Tan,86.77,18.0,0.029
+csl_match_5,230,breast,Super Skins,4,2,NC State,A: McCarty-Gajda-Winkler-Fox,87.31,14.0,
+csl_wild_card,147,breast,200 Back,,1,Indiana,Miroslav Knedla,97.74,10.0,
+csl_wild_card,147,breast,200 Back,,2,Stanford,Omer Wiener,99.5,7.0,0.0
+csl_wild_card,147,breast,200 Back,,3,Louisville,Filip Kosinski,99.55,6.0,
+csl_wild_card,147,breast,200 Back,,4,California,Jackson Jones,101.01,5.0,
+csl_wild_card,147,breast,200 Back,,5,Indiana,Owen McDonald,101.78,4.0,
+csl_wild_card,147,breast,200 Back,,6,California,Humberto Najera,102.6,3.0,
+csl_wild_card,147,breast,200 Back,,7,Stanford,Henry McFadden,102.85,2.0,0.0
+csl_wild_card,147,breast,200 Back,,8,Louisville,Nate Thomas,104.25,0.0,
+csl_wild_card,147,breast,200 Breast,,1,Stanford,Daniel Li,110.95,9.0,0.0
+csl_wild_card,147,breast,200 Breast,,2,Indiana,Joshua Bey,110.97,7.0,
+csl_wild_card,147,breast,200 Breast,,3,Louisville,Finnley Conklin,111.68,6.0,
+csl_wild_card,147,breast,200 Breast,,4,California,Yamato Okadome,112.45,5.0,
+csl_wild_card,147,breast,200 Breast,,5,Indiana,Noah Cakir,113.45,4.0,
+csl_wild_card,147,breast,200 Breast,,6,Louisville,Jacob Eccleston,114.02,3.0,
+csl_wild_card,147,breast,200 Breast,,7,California,Zachary Tan,117.51,2.0,
+csl_wild_card,147,breast,200 Breast,,8,Stanford,Evangelos Efrai NTOUMAS,118.07,1.0,0.0
+csl_wild_card,147,breast,500 Free,,1,Stanford,Ethan Ekk,248.41,10.0,0.0
+csl_wild_card,147,breast,500 Free,,2,Indiana,Gabriel Manteufel,249.27,7.0,
+csl_wild_card,147,breast,500 Free,,3,Stanford,Sander Kiær Sørensen,255.05,6.0,0.0
+csl_wild_card,147,breast,500 Free,,4,California,William Stanton,258.23,5.0,
+csl_wild_card,147,breast,500 Free,,5,Louisville,Oscar Isberg,258.91,4.0,
+csl_wild_card,147,breast,500 Free,,6,Indiana,Luke Whitlock,259.74,3.0,
+csl_wild_card,147,breast,500 Free,,7,Louisville,Max Hatcher,260.95,2.0,
+csl_wild_card,147,breast,500 Free,,8,California,Tim Wu,265.29,0.0,
+csl_wild_card,147,breast,4x50 Free Relay,,1,California,Wrede-Thumann-Smelzer-Brown,76.25,20.0,
+csl_wild_card,147,breast,4x50 Free Relay,,2,Indiana,Lee-McDonald-Carlbaum-Knedla,76.38,14.0,
+csl_wild_card,147,breast,4x50 Free Relay,,3,Louisville,Sheremet-Musso-Kaplan-Graham,77.36,12.0,
+csl_wild_card,147,breast,4x50 Free Relay,,4,Stanford,A: Harrington-Kravchenko-Harland-Tan,77.53,10.0,0.0
+csl_wild_card,147,breast,4x50 Free Relay,,5,Indiana,McDonald-Gulledge-Avakov-Rijnovean,77.54,8.0,
+csl_wild_card,147,breast,4x50 Free Relay,,6,California,Mazellier-Quarles-Jones-Okadome,78.29,6.0,
+csl_wild_card,147,breast,4x50 Free Relay,,7,Stanford,B: Li-Sørensen-Mueller-Wiener,80.26,4.0,0.023
+csl_wild_card,147,breast,4x50 Free Relay,,8,Louisville,Ceccarelli-Gover-Kosinski-Conklin,82.73,0.0,
+csl_wild_card,147,breast,200 Fly,,1,Indiana,Raekwon Noel,100.65,9.0,
+csl_wild_card,147,breast,200 Fly,,2,Stanford,Gibson Holmes,101.47,7.0,0.0
+csl_wild_card,147,breast,200 Fly,,3,Stanford,Henry McFadden,103.0,6.0,0.006
+csl_wild_card,147,breast,200 Fly,,4,California,Matteo Palmisani,104.25,5.0,
+csl_wild_card,147,breast,200 Fly,,5,California,Casper Puggaard,104.63,4.0,
+csl_wild_card,147,breast,200 Fly,,6,Louisville,Gregg Enoch,104.81,3.0,
+csl_wild_card,147,breast,200 Fly,,7,Louisville,Harrison Smith,104.94,2.0,
+csl_wild_card,147,breast,200 Fly,,8,Indiana,Noah Cakir,106.12,1.0,
+csl_wild_card,147,breast,100 IM,,1,Indiana,Owen McDonald,47.19,9.0,
+csl_wild_card,147,breast,100 IM,,2,Indiana,Toby Barnett,48.45,7.0,
+csl_wild_card,147,breast,100 IM,,3,Stanford,Ethan Harrington,48.47,6.0,0.006
+csl_wild_card,147,breast,100 IM,,4,Louisville,Rian Graham,48.51,5.0,
+csl_wild_card,147,breast,100 IM,,5,California,Humberto Najera,48.61,4.0,
+csl_wild_card,147,breast,100 IM,,6,Louisville,Jacob Eccleston,49.13,3.0,
+csl_wild_card,147,breast,100 IM,,7,California,Samuel Quarles,49.17,2.0,
+csl_wild_card,147,breast,100 IM,,8,Stanford,Omer Wiener,49.27,1.0,0.011
+csl_wild_card,147,breast,100 Back,,1,Indiana,Miroslav Knedla,44.71,10.0,
+csl_wild_card,147,breast,100 Back,,2,Stanford,Ethan Ekk,45.32,7.0,0.012
+csl_wild_card,147,breast,100 Back,,3,Stanford,Finn Harland,45.79,6.0,0.005
+csl_wild_card,147,breast,100 Back,,4,Louisville,Filip Kosinski,46.73,5.0,
+csl_wild_card,147,breast,100 Back,,5,Indiana,Raekwon Noel,47.44,4.0,
+csl_wild_card,147,breast,100 Back,,6,California,Albert Smelzer,47.51,3.0,
+csl_wild_card,147,breast,100 Back,,7,California,William Stanton,47.76,2.0,
+csl_wild_card,147,breast,100 Back,,8,Louisville,Nate Thomas,48.13,0.0,
+csl_wild_card,147,breast,100 Free,,1,California,John Thumann,42.35,9.0,
+csl_wild_card,147,breast,100 Free,,2,Indiana,Mikkel Lee,42.36,7.0,
+csl_wild_card,147,breast,100 Free,,3,Stanford,Nathan Foucu,42.95,6.0,0.0
+csl_wild_card,147,breast,100 Free,,4,Indiana,Vidar Carlbaum,43.02,5.0,
+csl_wild_card,147,breast,100 Free,,5,Louisville,Luca Ceccarelli,43.45,4.0,
+csl_wild_card,147,breast,100 Free,,6,California,Nans Mazellier,43.66,3.0,
+csl_wild_card,147,breast,100 Free,,7,Louisville,Ethan Gover,44.03,2.0,
+csl_wild_card,147,breast,100 Free,,8,Stanford,Jonathan Tan,44.45,1.0,0.005
+csl_wild_card,147,breast,Skins 50 Breast,1,1,California,Yamato Okadome,23.58,9.0,
+csl_wild_card,147,breast,Skins 50 Breast,1,2,Stanford,Daniel Li,24.02,7.0,0.005
+csl_wild_card,147,breast,Skins 50 Breast,1,3,Stanford,Evangelos Efrai NTOUMAS,24.15,6.0,0.0025
+csl_wild_card,147,breast,Skins 50 Breast,1,4,Louisville,Finnley Conklin,24.22,5.0,
+csl_wild_card,147,breast,Skins 50 Breast,1,5,Indiana,Toby Barnett,24.48,4.0,
+csl_wild_card,147,breast,Skins 50 Breast,1,6,Louisville,Jacob Eccleston,24.58,3.0,
+csl_wild_card,147,breast,Skins 50 Breast,1,7,California,Zachary Tan,24.7,2.0,
+csl_wild_card,147,breast,Skins 50 Breast,1,8,Indiana,Alexei Avakov,24.91,1.0,
+csl_wild_card,147,breast,Skins 50 Breast,2,1,Stanford,Daniel Li,24.17,9.0,0.0139
+csl_wild_card,147,breast,Skins 50 Breast,2,2,California,Yamato Okadome,24.44,7.0,
+csl_wild_card,147,breast,Skins 50 Breast,2,3,Stanford,Evangelos Efrai NTOUMAS,24.74,6.0,0.0116
+csl_wild_card,147,breast,Skins 50 Breast,2,4,Louisville,Finnley Conklin,25.04,5.0,
+csl_wild_card,147,breast,Skins 50 Breast,2,5,Louisville,Jacob Eccleston,25.13,4.0,
+csl_wild_card,147,breast,Skins 50 Breast,2,6,Indiana,Toby Barnett,25.45,3.0,
+csl_wild_card,147,breast,Skins 50 Breast,3,1,California,Yamato Okadome,23.99,9.0,
+csl_wild_card,147,breast,Skins 50 Breast,3,2,Stanford,Daniel Li,24.47,7.0,0.0218
+csl_wild_card,147,breast,Skins 50 Breast,3,3,Stanford,Evangelos Efrai NTOUMAS,24.99,6.0,0.0198
+csl_wild_card,147,breast,Skins 50 Breast,3,4,Louisville,Finnley Conklin,25.04,5.0,
+csl_wild_card,147,breast,Skins 50 Breast,4,1,California,Yamato Okadome,24.07,9.0,
+csl_wild_card,147,breast,Skins 50 Breast,4,2,Stanford,Daniel Li,24.91,7.0,0.0289
+csl_wild_card,147,breast,200 IM,,1,Indiana,Joshua Bey,103.49,9.0,
+csl_wild_card,147,breast,200 IM,,2,Stanford,Omer Wiener,104.14,7.0,0.006
+csl_wild_card,147,breast,200 IM,,3,Louisville,Gregg Enoch,104.55,6.0,
+csl_wild_card,147,breast,200 IM,,4,Indiana,Owen McDonald,105.02,5.0,
+csl_wild_card,147,breast,200 IM,,5,Stanford,Ethan Ekk,106.73,4.0,0.007
+csl_wild_card,147,breast,200 IM,,6,California,Humberto Najera,107.01,3.0,
+csl_wild_card,147,breast,200 IM,,7,Louisville,Nate Thomas,107.24,2.0,
+csl_wild_card,147,breast,200 IM,,8,California,Tim Wu,107.4,1.0,
+csl_wild_card,147,breast,100 Breast,,1,California,Yamato Okadome,50.65,9.0,
+csl_wild_card,147,breast,100 Breast,,2,Indiana,Alexei Avakov,51.56,7.0,
+csl_wild_card,147,breast,100 Breast,,3,Louisville,Finnley Conklin,51.99,6.0,
+csl_wild_card,147,breast,100 Breast,,4,Indiana,Toby Barnett,52.26,5.0,
+csl_wild_card,147,breast,100 Breast,,5,California,Zachary Tan,53.14,4.0,
+csl_wild_card,147,breast,100 Breast,,6,Stanford,Daniel Li,53.28,3.0,0.025
+csl_wild_card,147,breast,100 Breast,,7,Stanford,Abram Mueller,53.61,2.0,0.001
+csl_wild_card,147,breast,100 Breast,,8,Louisville,Jacob Eccleston,53.63,1.0,
+csl_wild_card,147,breast,50 Free,,1,Louisville,Nikita Sheremet,18.55,23.0,
+csl_wild_card,147,breast,50 Free,,2,California,Martin Wrede,19.13,7.0,
+csl_wild_card,147,breast,50 Free,,3,Indiana,Mikkel Lee,19.56,6.0,
+csl_wild_card,147,breast,50 Free,,4,California,John Thumann,19.76,0.0,
+csl_wild_card,147,breast,50 Free,,5,Stanford,Ethan Harrington,19.82,0.0,0.003
+csl_wild_card,147,breast,50 Free,,6,Stanford,Jonathan Tan,19.87,0.0,0.004
+csl_wild_card,147,breast,50 Free,,7,Indiana,Vidar Carlbaum,20.23,0.0,
+csl_wild_card,147,breast,50 Free,,8,Louisville,Aidan Kaplan,20.65,1.0,
+csl_wild_card,147,breast,100 Fly,,1,Louisville,Aiden Musso,44.8,9.0,
+csl_wild_card,147,breast,100 Fly,,2,California,Samuel Quarles,46.27,7.0,
+csl_wild_card,147,breast,100 Fly,,3,Stanford,Gibson Holmes,46.38,6.0,0.002
+csl_wild_card,147,breast,100 Fly,,4,Indiana,Raekwon Noel,46.67,5.0,
+csl_wild_card,147,breast,100 Fly,,5,Louisville,Rian Graham,46.94,4.0,
+csl_wild_card,147,breast,100 Fly,,6,California,Casper Puggaard,47.16,3.0,
+csl_wild_card,147,breast,100 Fly,,7,Stanford,Jonathan Tan,47.23,2.0,0.012
+csl_wild_card,147,breast,100 Fly,,8,Indiana,Elliot Rijnovean,47.38,1.0,
+csl_wild_card,147,breast,200 Free,,1,Stanford,Henry McFadden,91.39,10.0,0.002
+csl_wild_card,147,breast,200 Free,,2,California,Jackson Jones,92.07,7.0,
+csl_wild_card,147,breast,200 Free,,3,Louisville,Luca Ceccarelli,93.86,6.0,
+csl_wild_card,147,breast,200 Free,,4,Indiana,Joshua Bey,93.96,5.0,
+csl_wild_card,147,breast,200 Free,,5,Louisville,Oscar Isberg,93.99,4.0,
+csl_wild_card,147,breast,200 Free,,6,Indiana,William McDonald,94.44,3.0,
+csl_wild_card,147,breast,200 Free,,7,Stanford,Sander Kiær Sørensen,95.11,2.0,0.002
+csl_wild_card,147,breast,200 Free,,8,California,Nans Mazellier,98.21,0.0,
+csl_wild_card,147,breast,Super Skins,1,1,Stanford,B: Harland-NTOUMAS-Harrington-Kravchenko,84.15,18.0,0.004
+csl_wild_card,147,breast,Super Skins,1,2,Stanford,A: Carvalho-Li-Holmes-Tan,85.51,14.0,0.01
+csl_wild_card,147,breast,Super Skins,1,3,California,A: Najera-Okadome-Puggaard-Wrede,85.63,12.0,
+csl_wild_card,147,breast,Super Skins,1,4,California,B: Smelzer-Tan-Brown-Thumann,86.11,10.0,
+csl_wild_card,147,breast,Super Skins,1,5,Indiana,B: Rijnovean-Barnett-Noel-Gulledge,86.98,8.0,
+csl_wild_card,147,breast,Super Skins,1,6,Indiana,A: Knedla-Avakov-McDonald-Carlbaum,87.45,6.0,
+csl_wild_card,147,breast,Super Skins,1,7,Louisville,B: Thomas-Eccleston-Musso-Kaplan,87.96,4.0,
+csl_wild_card,147,breast,Super Skins,1,8,Louisville,A: Kosinski-Conklin-Graham-Sheremet,88.49,2.0,
+csl_wild_card,147,breast,Super Skins,2,1,Stanford,A: Carvalho-Li-Holmes-Tan,85.47,32.0,0.018
+csl_wild_card,147,breast,Super Skins,2,2,Stanford,B: Harland-NTOUMAS-Harrington-Kravchenko,85.65,14.0,0.013
+csl_wild_card,147,breast,Super Skins,2,3,California,A: Najera-Okadome-Puggaard-Wrede,87.39,12.0,
+csl_wild_card,147,breast,Super Skins,2,4,Indiana,B: Rijnovean-Barnett-Noel-Gulledge,88.08,10.0,
+csl_wild_card,147,breast,Super Skins,2,DQ,California,B: Smelzer-Tan-Brown-Thumann,,0.0,
+csl_wild_card,147,breast,Super Skins,2,DQ,Indiana,A: Knedla-Avakov-McDonald-Carlbaum,,0.0,
+csl_wild_card,147,breast,Super Skins,3,1,Stanford,A: Carvalho-Li-Holmes-Tan,84.95,28.0,0.024
+csl_wild_card,147,breast,Super Skins,3,2,Stanford,B: Harland-NTOUMAS-Harrington-Kravchenko,85.72,14.0,0.02
+csl_wild_card,147,breast,Super Skins,3,3,California,A: Najera-Okadome-Puggaard-Wrede,89.39,12.0,
+csl_wild_card,147,breast,Super Skins,3,DQ,Indiana,B: Rijnovean-Barnett-Noel-Gulledge,,0.0,
+csl_wild_card,147,breast,Super Skins,4,1,Stanford,A: Carvalho-Li-Holmes-Tan,86.76,18.0,0.03
+csl_wild_card,147,breast,Super Skins,4,2,Stanford,B: Harland-NTOUMAS-Harrington-Kravchenko,87.36,14.0,0.026

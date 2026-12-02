@@ -105,7 +105,7 @@ csl_match_3,0.02,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden
 csl_match_3,0.02,200 IM,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Ethan Ekk & Jason Zhao
 csl_match_3,0.02,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_3,0.02,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
-csl_match_3,0.02,100 Fly,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
+csl_match_3,0.02,100 Fly,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
 csl_match_3,0.02,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen
 csl_match_3,0.0225,200 Back,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Omer Wiener
 csl_match_3,0.0225,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
@@ -117,7 +117,7 @@ csl_match_3,0.0225,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadd
 csl_match_3,0.0225,200 IM,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Ethan Ekk & Jason Zhao
 csl_match_3,0.0225,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_3,0.0225,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
-csl_match_3,0.0225,100 Fly,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
+csl_match_3,0.0225,100 Fly,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
 csl_match_3,0.0225,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen
 csl_match_3,0.025,200 Back,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Omer Wiener
 csl_match_3,0.025,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
@@ -129,7 +129,7 @@ csl_match_3,0.025,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadde
 csl_match_3,0.025,200 IM,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Ethan Ekk & Jason Zhao
 csl_match_3,0.025,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_3,0.025,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
-csl_match_3,0.025,100 Fly,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
+csl_match_3,0.025,100 Fly,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
 csl_match_3,0.025,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen
 csl_match_3,0.0275,200 Back,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Omer Wiener
 csl_match_3,0.0275,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
@@ -137,11 +137,11 @@ csl_match_3,0.0275,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sande
 csl_match_3,0.0275,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
 csl_match_3,0.0275,100 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_3,0.0275,100 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Ray Liu
-csl_match_3,0.0275,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
+csl_match_3,0.0275,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Harrington & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
 csl_match_3,0.0275,200 IM,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Ethan Ekk & Jason Zhao
 csl_match_3,0.0275,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_3,0.0275,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
-csl_match_3,0.0275,100 Fly,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
+csl_match_3,0.0275,100 Fly,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
 csl_match_3,0.0275,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen
 csl_match_3,0.03,200 Back,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Omer Wiener
 csl_match_3,0.03,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
@@ -149,11 +149,11 @@ csl_match_3,0.03,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander 
 csl_match_3,0.03,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
 csl_match_3,0.03,100 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_3,0.03,100 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Ray Liu
-csl_match_3,0.03,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
+csl_match_3,0.03,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Harrington & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
 csl_match_3,0.03,200 IM,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Ethan Ekk & Jason Zhao
 csl_match_3,0.03,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_3,0.03,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
-csl_match_3,0.03,100 Fly,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
+csl_match_3,0.03,100 Fly,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
 csl_match_3,0.03,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen
 csl_match_3,0.0325,200 Back,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Omer Wiener
 csl_match_3,0.0325,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
@@ -161,95 +161,95 @@ csl_match_3,0.0325,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sande
 csl_match_3,0.0325,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
 csl_match_3,0.0325,100 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_3,0.0325,100 Back,Ethan Ekk & Ethan Harrington,Ethan Ekk & Ethan Harrington,Ethan Ekk & Ethan Harrington,Ethan Ekk & Omer Wiener,Ethan Ekk & Ray Liu
-csl_match_3,0.0325,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
+csl_match_3,0.0325,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
 csl_match_3,0.0325,200 IM,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Ethan Ekk & Jason Zhao
 csl_match_3,0.0325,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_3,0.0325,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
-csl_match_3,0.0325,100 Fly,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
+csl_match_3,0.0325,100 Fly,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
 csl_match_3,0.0325,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen
 csl_match_3,0.035,200 Back,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Omer Wiener
 csl_match_3,0.035,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_3,0.035,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Henry McFadden & Ray Liu
 csl_match_3,0.035,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_3,0.035,100 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_3,0.035,100 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_3,0.035,100 Back,Ethan Ekk & Ethan Harrington,Ethan Ekk & Ethan Harrington,Ethan Ekk & Ethan Harrington,Ethan Ekk & Omer Wiener,Ethan Ekk & Ray Liu
-csl_match_3,0.035,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
+csl_match_3,0.035,100 Free,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
 csl_match_3,0.035,200 IM,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Ethan Ekk & Jason Zhao
 csl_match_3,0.035,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_3,0.035,50 Free,Ethan Harrington & Nathan Foucu,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
-csl_match_3,0.035,100 Fly,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
+csl_match_3,0.035,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
+csl_match_3,0.035,100 Fly,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
 csl_match_3,0.035,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen
 csl_match_3,0.0375,200 Back,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Omer Wiener
 csl_match_3,0.0375,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_3,0.0375,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Henry McFadden & Ray Liu
 csl_match_3,0.0375,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_3,0.0375,100 IM,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
-csl_match_3,0.0375,100 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Ethan Harrington,Ethan Ekk & Ethan Harrington,Ethan Ekk & Omer Wiener,Ethan Ekk & Ray Liu
-csl_match_3,0.0375,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
+csl_match_3,0.0375,100 IM,Andy Kravchenko & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_3,0.0375,100 Back,Ethan Ekk & Ethan Harrington,Ethan Ekk & Ethan Harrington,Ethan Ekk & Ethan Harrington,Ethan Ekk & Omer Wiener,Ethan Ekk & Ray Liu
+csl_match_3,0.0375,100 Free,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
 csl_match_3,0.0375,200 IM,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Ethan Ekk & Jason Zhao
 csl_match_3,0.0375,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_3,0.0375,50 Free,Ethan Harrington & Nathan Foucu,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
+csl_match_3,0.0375,50 Free,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
 csl_match_3,0.0375,100 Fly,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
 csl_match_3,0.0375,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen
 csl_match_3,0.04,200 Back,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Omer Wiener
 csl_match_3,0.04,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_3,0.04,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Henry McFadden & Ray Liu
 csl_match_3,0.04,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_3,0.04,100 IM,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
-csl_match_3,0.04,100 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Ethan Harrington,Ethan Ekk & Ethan Harrington,Ethan Ekk & Omer Wiener,Ethan Ekk & Ray Liu
-csl_match_3,0.04,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
+csl_match_3,0.04,100 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_3,0.04,100 Back,Ethan Ekk & Ethan Harrington,Ethan Ekk & Ethan Harrington,Ethan Ekk & Ethan Harrington,Ethan Ekk & Omer Wiener,Ethan Ekk & Ray Liu
+csl_match_3,0.04,100 Free,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
 csl_match_3,0.04,200 IM,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Ethan Ekk & Jason Zhao
 csl_match_3,0.04,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_3,0.04,50 Free,Ethan Harrington & Nathan Foucu,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
+csl_match_3,0.04,50 Free,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
 csl_match_3,0.04,100 Fly,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
 csl_match_3,0.04,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen
 csl_match_3,0.0425,200 Back,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Omer Wiener
 csl_match_3,0.0425,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_3,0.0425,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Henry McFadden & Ray Liu
-csl_match_3,0.0425,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_3,0.0425,100 IM,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
-csl_match_3,0.0425,100 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Ethan Harrington,Ethan Ekk & Ethan Harrington,Ethan Ekk & Omer Wiener,Ethan Ekk & Ray Liu
-csl_match_3,0.0425,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
+csl_match_3,0.0425,200 Fly,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
+csl_match_3,0.0425,100 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_3,0.0425,100 Back,Ethan Ekk & Ethan Harrington,Ethan Ekk & Ethan Harrington,Ethan Ekk & Ethan Harrington,Ethan Ekk & Omer Wiener,Ethan Ekk & Ray Liu
+csl_match_3,0.0425,100 Free,Henry McFadden & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
 csl_match_3,0.0425,200 IM,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Ethan Ekk & Jason Zhao
 csl_match_3,0.0425,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_3,0.0425,50 Free,Ethan Harrington & Nathan Foucu,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
-csl_match_3,0.0425,100 Fly,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
+csl_match_3,0.0425,50 Free,Andy Kravchenko & Ethan Harrington,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
+csl_match_3,0.0425,100 Fly,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
 csl_match_3,0.0425,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen
 csl_match_3,0.045,200 Back,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Omer Wiener
 csl_match_3,0.045,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_3,0.045,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Henry McFadden & Ray Liu
-csl_match_3,0.045,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_3,0.045,100 IM,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_3,0.045,500 Free,Ethan Ekk & Maxwell Stanislaus,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Henry McFadden & Ray Liu
+csl_match_3,0.045,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
+csl_match_3,0.045,100 IM,Daniel Li & Gibson Holmes,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_3,0.045,100 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Ethan Harrington,Ethan Ekk & Ethan Harrington,Ethan Ekk & Omer Wiener,Ethan Ekk & Ray Liu
-csl_match_3,0.045,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
+csl_match_3,0.045,100 Free,Jonathan Tan & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
 csl_match_3,0.045,200 IM,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Ethan Ekk & Jason Zhao
 csl_match_3,0.045,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_3,0.045,50 Free,Ethan Harrington & Nathan Foucu,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
-csl_match_3,0.045,100 Fly,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
+csl_match_3,0.045,50 Free,Andy Kravchenko & Ethan Harrington,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
+csl_match_3,0.045,100 Fly,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
 csl_match_3,0.045,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen
 csl_match_3,0.0475,200 Back,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Omer Wiener
 csl_match_3,0.0475,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_3,0.0475,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Henry McFadden & Ray Liu
-csl_match_3,0.0475,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_3,0.0475,100 IM,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_3,0.0475,500 Free,Ethan Ekk & Maxwell Stanislaus,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Henry McFadden & Ray Liu
+csl_match_3,0.0475,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
+csl_match_3,0.0475,100 IM,Andy Kravchenko & Daniel Li,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_3,0.0475,100 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Ethan Harrington,Ethan Ekk & Ethan Harrington,Ethan Ekk & Omer Wiener,Ethan Ekk & Ray Liu
-csl_match_3,0.0475,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
+csl_match_3,0.0475,100 Free,Jonathan Tan & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
 csl_match_3,0.0475,200 IM,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Ethan Ekk & Jason Zhao
 csl_match_3,0.0475,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_3,0.0475,50 Free,Ethan Harrington & Nathan Foucu,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
-csl_match_3,0.0475,100 Fly,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
+csl_match_3,0.0475,50 Free,Andy Kravchenko & Ethan Harrington,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
+csl_match_3,0.0475,100 Fly,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
 csl_match_3,0.0475,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen
 csl_match_3,0.05,200 Back,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Ray Liu,Ethan Ekk & Omer Wiener
 csl_match_3,0.05,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_3,0.05,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Henry McFadden & Ray Liu
-csl_match_3,0.05,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_3,0.05,100 IM,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_3,0.05,500 Free,Ethan Ekk & Maxwell Stanislaus,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Henry McFadden & Ray Liu
+csl_match_3,0.05,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
+csl_match_3,0.05,100 IM,Andy Kravchenko & Daniel Li,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_3,0.05,100 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Ethan Harrington,Ethan Ekk & Ethan Harrington,Ethan Ekk & Omer Wiener,Ethan Ekk & Ray Liu
-csl_match_3,0.05,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
-csl_match_3,0.05,200 IM,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Ethan Ekk & Jason Zhao
+csl_match_3,0.05,100 Free,Jonathan Tan & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Nathan Foucu & Sander Kiær Sørensen
+csl_match_3,0.05,200 IM,Jason Zhao & Ray Liu,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Jason Zhao & Omer Wiener,Ethan Ekk & Jason Zhao
 csl_match_3,0.05,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_3,0.05,50 Free,Ethan Harrington & Nathan Foucu,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
-csl_match_3,0.05,100 Fly,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
+csl_match_3,0.05,50 Free,Andy Kravchenko & Ethan Harrington,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
+csl_match_3,0.05,100 Fly,Jonathan Tan & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus,Jonathan Tan & Maxwell Stanislaus,Gibson Holmes & Maxwell Stanislaus
 csl_match_3,0.05,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen
 csl_match_5,0.0,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener
 csl_match_5,0.0,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
@@ -269,8 +269,8 @@ csl_match_5,0.0025,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sande
 csl_match_5,0.0025,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
 csl_match_5,0.0025,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.0025,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.0025,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
-csl_match_5,0.0025,200 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
+csl_match_5,0.0025,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.0025,200 IM,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
 csl_match_5,0.0025,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.0025,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
 csl_match_5,0.0025,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
@@ -281,7 +281,7 @@ csl_match_5,0.005,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander
 csl_match_5,0.005,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
 csl_match_5,0.005,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.005,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.005,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.005,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
 csl_match_5,0.005,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
 csl_match_5,0.005,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.005,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
@@ -293,8 +293,8 @@ csl_match_5,0.0075,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sande
 csl_match_5,0.0075,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
 csl_match_5,0.0075,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.0075,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.0075,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
-csl_match_5,0.0075,200 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
+csl_match_5,0.0075,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.0075,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
 csl_match_5,0.0075,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.0075,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
 csl_match_5,0.0075,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
@@ -305,7 +305,7 @@ csl_match_5,0.01,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander 
 csl_match_5,0.01,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
 csl_match_5,0.01,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.01,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.01,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.01,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
 csl_match_5,0.01,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
 csl_match_5,0.01,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.01,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
@@ -317,7 +317,7 @@ csl_match_5,0.0125,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sande
 csl_match_5,0.0125,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
 csl_match_5,0.0125,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.0125,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.0125,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.0125,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
 csl_match_5,0.0125,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
 csl_match_5,0.0125,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.0125,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
@@ -329,7 +329,7 @@ csl_match_5,0.015,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander
 csl_match_5,0.015,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
 csl_match_5,0.015,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.015,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.015,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.015,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
 csl_match_5,0.015,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
 csl_match_5,0.015,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.015,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
@@ -341,7 +341,7 @@ csl_match_5,0.0175,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sande
 csl_match_5,0.0175,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
 csl_match_5,0.0175,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.0175,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.0175,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.0175,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
 csl_match_5,0.0175,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
 csl_match_5,0.0175,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.0175,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
@@ -353,7 +353,7 @@ csl_match_5,0.02,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander 
 csl_match_5,0.02,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
 csl_match_5,0.02,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.02,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.02,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.02,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
 csl_match_5,0.02,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
 csl_match_5,0.02,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.02,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
@@ -365,7 +365,7 @@ csl_match_5,0.0225,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sande
 csl_match_5,0.0225,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
 csl_match_5,0.0225,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.0225,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.0225,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.0225,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
 csl_match_5,0.0225,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
 csl_match_5,0.0225,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.0225,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
@@ -377,128 +377,128 @@ csl_match_5,0.025,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander
 csl_match_5,0.025,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
 csl_match_5,0.025,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.025,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.025,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
-csl_match_5,0.025,200 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
+csl_match_5,0.025,100 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.025,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
 csl_match_5,0.025,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.025,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
-csl_match_5,0.025,100 Fly,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
+csl_match_5,0.025,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
 csl_match_5,0.025,200 Free,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao
 csl_match_5,0.0275,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener
 csl_match_5,0.0275,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.0275,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
 csl_match_5,0.0275,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_5,0.0275,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_5,0.0275,100 IM,Evangelos Efrai NTOUMAS & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.0275,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.0275,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
-csl_match_5,0.0275,200 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
+csl_match_5,0.0275,100 Free,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.0275,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
 csl_match_5,0.0275,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.0275,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
-csl_match_5,0.0275,100 Fly,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
+csl_match_5,0.0275,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
 csl_match_5,0.0275,200 Free,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao
 csl_match_5,0.03,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener
 csl_match_5,0.03,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.03,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
 csl_match_5,0.03,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_5,0.03,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_5,0.03,100 IM,Evangelos Efrai NTOUMAS & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.03,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.03,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
-csl_match_5,0.03,200 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
+csl_match_5,0.03,100 Free,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.03,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
 csl_match_5,0.03,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.03,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
-csl_match_5,0.03,100 Fly,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
+csl_match_5,0.03,100 Fly,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
 csl_match_5,0.03,200 Free,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao
 csl_match_5,0.0325,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener
 csl_match_5,0.0325,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.0325,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
 csl_match_5,0.0325,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_5,0.0325,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_5,0.0325,100 IM,Evangelos Efrai NTOUMAS & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.0325,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.0325,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
-csl_match_5,0.0325,200 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
+csl_match_5,0.0325,100 Free,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.0325,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
 csl_match_5,0.0325,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.0325,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
-csl_match_5,0.0325,100 Fly,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
+csl_match_5,0.0325,100 Fly,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
 csl_match_5,0.0325,200 Free,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao
 csl_match_5,0.035,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener
 csl_match_5,0.035,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_5,0.035,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
+csl_match_5,0.035,500 Free,Ethan Ekk & Sander Kiær Sørensen,Maxwell Stanislaus & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
 csl_match_5,0.035,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_5,0.035,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_5,0.035,100 IM,Evangelos Efrai NTOUMAS & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.035,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.035,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
-csl_match_5,0.035,200 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
+csl_match_5,0.035,100 Free,Ethan Harrington & Henry McFadden,Ethan Harrington & Henry McFadden,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.035,200 IM,Gibson Holmes & Omer Wiener,Ethan Ekk & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
 csl_match_5,0.035,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.035,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
-csl_match_5,0.035,100 Fly,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
+csl_match_5,0.035,100 Fly,Jonathan Tan & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
 csl_match_5,0.035,200 Free,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao
 csl_match_5,0.0375,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener
 csl_match_5,0.0375,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_5,0.0375,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
-csl_match_5,0.0375,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_5,0.0375,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_5,0.0375,500 Free,Ethan Ekk & Sander Kiær Sørensen,Maxwell Stanislaus & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
+csl_match_5,0.0375,200 Fly,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
+csl_match_5,0.0375,100 IM,Evangelos Efrai NTOUMAS & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.0375,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.0375,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
-csl_match_5,0.0375,200 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
-csl_match_5,0.0375,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
+csl_match_5,0.0375,100 Free,Ethan Harrington & Henry McFadden,Ethan Harrington & Henry McFadden,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.0375,200 IM,Davi Carvalho & Omer Wiener,Ethan Ekk & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
+csl_match_5,0.0375,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Evangelos Efrai NTOUMAS & Jason Zhao,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.0375,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
 csl_match_5,0.0375,100 Fly,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
 csl_match_5,0.0375,200 Free,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao
 csl_match_5,0.04,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener
 csl_match_5,0.04,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_5,0.04,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
-csl_match_5,0.04,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_5,0.04,100 IM,Evangelos Efrai NTOUMAS & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_5,0.04,500 Free,Ethan Ekk & Sander Kiær Sørensen,Maxwell Stanislaus & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
+csl_match_5,0.04,200 Fly,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
+csl_match_5,0.04,100 IM,Evangelos Efrai NTOUMAS & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.04,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.04,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
-csl_match_5,0.04,200 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
-csl_match_5,0.04,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
+csl_match_5,0.04,100 Free,Ethan Harrington & Henry McFadden,Ethan Harrington & Henry McFadden,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.04,200 IM,Davi Carvalho & Omer Wiener,Ethan Ekk & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
+csl_match_5,0.04,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Evangelos Efrai NTOUMAS & Jason Zhao,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.04,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
 csl_match_5,0.04,100 Fly,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
 csl_match_5,0.04,200 Free,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao
 csl_match_5,0.0425,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener
 csl_match_5,0.0425,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_5,0.0425,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
+csl_match_5,0.0425,500 Free,Maxwell Stanislaus & Sander Kiær Sørensen,Maxwell Stanislaus & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
 csl_match_5,0.0425,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_5,0.0425,100 IM,Evangelos Efrai NTOUMAS & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_5,0.0425,100 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.0425,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.0425,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
-csl_match_5,0.0425,200 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
-csl_match_5,0.0425,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
+csl_match_5,0.0425,100 Free,Ethan Harrington & Henry McFadden,Ethan Harrington & Henry McFadden,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.0425,200 IM,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
+csl_match_5,0.0425,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Evangelos Efrai NTOUMAS & Jason Zhao,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.0425,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
 csl_match_5,0.0425,100 Fly,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
 csl_match_5,0.0425,200 Free,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao
 csl_match_5,0.045,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener
 csl_match_5,0.045,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_5,0.045,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
-csl_match_5,0.045,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_5,0.045,100 IM,Evangelos Efrai NTOUMAS & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_5,0.045,500 Free,Maxwell Stanislaus & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
+csl_match_5,0.045,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
+csl_match_5,0.045,100 IM,Daniel Li & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
 csl_match_5,0.045,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.045,100 Free,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
-csl_match_5,0.045,200 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
-csl_match_5,0.045,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
+csl_match_5,0.045,100 Free,Ethan Harrington & Henry McFadden,Henry McFadden & Nathan Foucu,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.045,200 IM,Ethan Ekk & Omer Wiener,Davi Carvalho & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
+csl_match_5,0.045,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Evangelos Efrai NTOUMAS & Jason Zhao,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.045,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
 csl_match_5,0.045,100 Fly,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
 csl_match_5,0.045,200 Free,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao
 csl_match_5,0.0475,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener
 csl_match_5,0.0475,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_5,0.0475,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
-csl_match_5,0.0475,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_5,0.0475,100 IM,Evangelos Efrai NTOUMAS & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
-csl_match_5,0.0475,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.0475,100 Free,Ethan Harrington & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
-csl_match_5,0.0475,200 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
-csl_match_5,0.0475,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
+csl_match_5,0.0475,500 Free,Maxwell Stanislaus & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
+csl_match_5,0.0475,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
+csl_match_5,0.0475,100 IM,Daniel Li & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_5,0.0475,100 Back,Ethan Ekk & Finn Harland,Finn Harland & Omer Wiener,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
+csl_match_5,0.0475,100 Free,Ethan Harrington & Henry McFadden,Henry McFadden & Nathan Foucu,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.0475,200 IM,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
+csl_match_5,0.0475,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Evangelos Efrai NTOUMAS & Jason Zhao,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.0475,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
 csl_match_5,0.0475,100 Fly,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
 csl_match_5,0.0475,200 Free,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao,Henry McFadden & Jason Zhao
 csl_match_5,0.05,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener
 csl_match_5,0.05,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
-csl_match_5,0.05,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
-csl_match_5,0.05,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
-csl_match_5,0.05,100 IM,Evangelos Efrai NTOUMAS & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
-csl_match_5,0.05,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
-csl_match_5,0.05,100 Free,Ethan Harrington & Jonathan Tan,Henry McFadden & Jonathan Tan,Henry McFadden & Jonathan Tan,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
-csl_match_5,0.05,200 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
+csl_match_5,0.05,500 Free,Maxwell Stanislaus & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Davi Carvalho & Henry McFadden
+csl_match_5,0.05,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Maxwell Stanislaus
+csl_match_5,0.05,100 IM,Daniel Li & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener
+csl_match_5,0.05,100 Back,Ethan Ekk & Finn Harland,Finn Harland & Omer Wiener,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland
+csl_match_5,0.05,100 Free,Ethan Harrington & Henry McFadden,Henry McFadden & Nathan Foucu,Jonathan Tan & Nathan Foucu,Ethan Harrington & Henry McFadden,Henry McFadden & Sander Kiær Sørensen
+csl_match_5,0.05,200 IM,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Davi Carvalho & Ethan Ekk
 csl_match_5,0.05,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Evangelos Efrai NTOUMAS & Jason Zhao,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_match_5,0.05,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan
 csl_match_5,0.05,100 Fly,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Sander Kiær Sørensen,Gibson Holmes & Jonathan Tan,Gibson Holmes & Sander Kiær Sørensen
@@ -546,7 +546,7 @@ csl_wild_card,0.0075,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henr
 csl_wild_card,0.0075,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
 csl_wild_card,0.0075,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
 csl_wild_card,0.0075,100 Free,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
-csl_wild_card,0.0075,200 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
+csl_wild_card,0.0075,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
 csl_wild_card,0.0075,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
 csl_wild_card,0.0075,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
 csl_wild_card,0.0075,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
@@ -558,7 +558,7 @@ csl_wild_card,0.01,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry 
 csl_wild_card,0.01,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
 csl_wild_card,0.01,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
 csl_wild_card,0.01,100 Free,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
-csl_wild_card,0.01,200 IM,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
+csl_wild_card,0.01,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
 csl_wild_card,0.01,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
 csl_wild_card,0.01,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
 csl_wild_card,0.01,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
@@ -591,8 +591,8 @@ csl_wild_card,0.0175,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Et
 csl_wild_card,0.0175,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_wild_card,0.0175,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen
 csl_wild_card,0.0175,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden
-csl_wild_card,0.0175,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
-csl_wild_card,0.0175,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
+csl_wild_card,0.0175,100 IM,Ethan Harrington & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
+csl_wild_card,0.0175,100 Back,Ethan Ekk & Finn Harland,Finn Harland & Omer Wiener,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
 csl_wild_card,0.0175,100 Free,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
 csl_wild_card,0.0175,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
 csl_wild_card,0.0175,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
@@ -603,8 +603,8 @@ csl_wild_card,0.02,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Etha
 csl_wild_card,0.02,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_wild_card,0.02,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen
 csl_wild_card,0.02,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden
-csl_wild_card,0.02,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
-csl_wild_card,0.02,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
+csl_wild_card,0.02,100 IM,Ethan Harrington & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
+csl_wild_card,0.02,100 Back,Ethan Ekk & Finn Harland,Finn Harland & Omer Wiener,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
 csl_wild_card,0.02,100 Free,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
 csl_wild_card,0.02,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
 csl_wild_card,0.02,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
@@ -615,10 +615,10 @@ csl_wild_card,0.0225,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Et
 csl_wild_card,0.0225,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_wild_card,0.0225,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen
 csl_wild_card,0.0225,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden
-csl_wild_card,0.0225,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
-csl_wild_card,0.0225,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
-csl_wild_card,0.0225,100 Free,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
-csl_wild_card,0.0225,200 IM,Gibson Holmes & Omer Wiener,Gibson Holmes & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
+csl_wild_card,0.0225,100 IM,Daniel Li & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
+csl_wild_card,0.0225,100 Back,Ethan Ekk & Finn Harland,Finn Harland & Omer Wiener,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
+csl_wild_card,0.0225,100 Free,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
+csl_wild_card,0.0225,200 IM,Gibson Holmes & Omer Wiener,Ethan Ekk & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
 csl_wild_card,0.0225,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
 csl_wild_card,0.0225,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
 csl_wild_card,0.0225,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
@@ -627,131 +627,131 @@ csl_wild_card,0.025,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Eth
 csl_wild_card,0.025,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_wild_card,0.025,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen
 csl_wild_card,0.025,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden
-csl_wild_card,0.025,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
-csl_wild_card,0.025,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
-csl_wild_card,0.025,100 Free,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
-csl_wild_card,0.025,200 IM,Davi Carvalho & Omer Wiener,Davi Carvalho & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
+csl_wild_card,0.025,100 IM,Daniel Li & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
+csl_wild_card,0.025,100 Back,Ethan Ekk & Finn Harland,Finn Harland & Omer Wiener,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
+csl_wild_card,0.025,100 Free,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
+csl_wild_card,0.025,200 IM,Davi Carvalho & Omer Wiener,Ethan Ekk & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
 csl_wild_card,0.025,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
-csl_wild_card,0.025,50 Free,Andy Kravchenko & Ethan Harrington,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
+csl_wild_card,0.025,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
 csl_wild_card,0.025,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
 csl_wild_card,0.025,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu
 csl_wild_card,0.0275,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Davi Carvalho & Finn Harland
 csl_wild_card,0.0275,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_wild_card,0.0275,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen
 csl_wild_card,0.0275,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden
-csl_wild_card,0.0275,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
-csl_wild_card,0.0275,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
-csl_wild_card,0.0275,100 Free,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
-csl_wild_card,0.0275,200 IM,Davi Carvalho & Omer Wiener,Davi Carvalho & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
+csl_wild_card,0.0275,100 IM,Daniel Li & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
+csl_wild_card,0.0275,100 Back,Ethan Ekk & Finn Harland,Finn Harland & Omer Wiener,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
+csl_wild_card,0.0275,100 Free,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
+csl_wild_card,0.0275,200 IM,Davi Carvalho & Omer Wiener,Ethan Ekk & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
 csl_wild_card,0.0275,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
-csl_wild_card,0.0275,50 Free,Andy Kravchenko & Ethan Harrington,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
+csl_wild_card,0.0275,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
 csl_wild_card,0.0275,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
 csl_wild_card,0.0275,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu
 csl_wild_card,0.03,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Davi Carvalho & Finn Harland
 csl_wild_card,0.03,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_wild_card,0.03,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen
 csl_wild_card,0.03,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden
-csl_wild_card,0.03,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
-csl_wild_card,0.03,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
-csl_wild_card,0.03,100 Free,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
-csl_wild_card,0.03,200 IM,Davi Carvalho & Omer Wiener,Davi Carvalho & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
-csl_wild_card,0.03,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
-csl_wild_card,0.03,50 Free,Andy Kravchenko & Ethan Harrington,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
+csl_wild_card,0.03,100 IM,Daniel Li & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
+csl_wild_card,0.03,100 Back,Ethan Ekk & Finn Harland,Finn Harland & Omer Wiener,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
+csl_wild_card,0.03,100 Free,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
+csl_wild_card,0.03,200 IM,Davi Carvalho & Omer Wiener,Ethan Ekk & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
+csl_wild_card,0.03,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
+csl_wild_card,0.03,50 Free,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
 csl_wild_card,0.03,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
 csl_wild_card,0.03,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu
 csl_wild_card,0.0325,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Davi Carvalho & Finn Harland
 csl_wild_card,0.0325,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_wild_card,0.0325,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen
 csl_wild_card,0.0325,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden
-csl_wild_card,0.0325,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
-csl_wild_card,0.0325,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
-csl_wild_card,0.0325,100 Free,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
-csl_wild_card,0.0325,200 IM,Davi Carvalho & Omer Wiener,Davi Carvalho & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
-csl_wild_card,0.0325,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
+csl_wild_card,0.0325,100 IM,Daniel Li & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
+csl_wild_card,0.0325,100 Back,Ethan Ekk & Finn Harland,Finn Harland & Omer Wiener,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
+csl_wild_card,0.0325,100 Free,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
+csl_wild_card,0.0325,200 IM,Davi Carvalho & Omer Wiener,Ethan Ekk & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
+csl_wild_card,0.0325,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
 csl_wild_card,0.0325,50 Free,Andy Kravchenko & Ethan Harrington,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
-csl_wild_card,0.0325,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Henry McFadden,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
+csl_wild_card,0.0325,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
 csl_wild_card,0.0325,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu
 csl_wild_card,0.035,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Davi Carvalho & Finn Harland
 csl_wild_card,0.035,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_wild_card,0.035,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen
 csl_wild_card,0.035,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden
-csl_wild_card,0.035,100 IM,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
+csl_wild_card,0.035,100 IM,Daniel Li & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
 csl_wild_card,0.035,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
-csl_wild_card,0.035,100 Free,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
+csl_wild_card,0.035,100 Free,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
 csl_wild_card,0.035,200 IM,Davi Carvalho & Omer Wiener,Davi Carvalho & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
-csl_wild_card,0.035,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
+csl_wild_card,0.035,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
 csl_wild_card,0.035,50 Free,Andy Kravchenko & Ethan Harrington,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
-csl_wild_card,0.035,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Henry McFadden,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
+csl_wild_card,0.035,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
 csl_wild_card,0.035,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu
-csl_wild_card,0.0375,200 Back,Henry McFadden & Omer Wiener,Henry McFadden & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Davi Carvalho & Finn Harland
+csl_wild_card,0.0375,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Davi Carvalho & Finn Harland
 csl_wild_card,0.0375,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_wild_card,0.0375,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen
 csl_wild_card,0.0375,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden
-csl_wild_card,0.0375,100 IM,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
-csl_wild_card,0.0375,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
+csl_wild_card,0.0375,100 IM,Daniel Li & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
+csl_wild_card,0.0375,100 Back,Ethan Ekk & Finn Harland,Finn Harland & Omer Wiener,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
 csl_wild_card,0.0375,100 Free,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
-csl_wild_card,0.0375,200 IM,Davi Carvalho & Omer Wiener,Davi Carvalho & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
-csl_wild_card,0.0375,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
+csl_wild_card,0.0375,200 IM,Davi Carvalho & Omer Wiener,Ethan Ekk & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
+csl_wild_card,0.0375,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
 csl_wild_card,0.0375,50 Free,Andy Kravchenko & Ethan Harrington,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
-csl_wild_card,0.0375,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Henry McFadden,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
-csl_wild_card,0.0375,200 Free,Ethan Ekk & Henry McFadden,Ethan Ekk & Henry McFadden,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu
-csl_wild_card,0.04,200 Back,Henry McFadden & Omer Wiener,Henry McFadden & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Davi Carvalho & Finn Harland
+csl_wild_card,0.0375,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
+csl_wild_card,0.0375,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu
+csl_wild_card,0.04,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Davi Carvalho & Finn Harland
 csl_wild_card,0.04,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_wild_card,0.04,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen
 csl_wild_card,0.04,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden
-csl_wild_card,0.04,100 IM,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
+csl_wild_card,0.04,100 IM,Daniel Li & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
 csl_wild_card,0.04,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
 csl_wild_card,0.04,100 Free,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
 csl_wild_card,0.04,200 IM,Davi Carvalho & Omer Wiener,Davi Carvalho & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
 csl_wild_card,0.04,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
 csl_wild_card,0.04,50 Free,Andy Kravchenko & Ethan Harrington,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
-csl_wild_card,0.04,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Henry McFadden,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
-csl_wild_card,0.04,200 Free,Ethan Ekk & Henry McFadden,Ethan Ekk & Henry McFadden,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu
-csl_wild_card,0.0425,200 Back,Henry McFadden & Omer Wiener,Henry McFadden & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Davi Carvalho & Finn Harland
+csl_wild_card,0.04,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
+csl_wild_card,0.04,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu
+csl_wild_card,0.0425,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Davi Carvalho & Finn Harland
 csl_wild_card,0.0425,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_wild_card,0.0425,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen
 csl_wild_card,0.0425,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden
-csl_wild_card,0.0425,100 IM,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
-csl_wild_card,0.0425,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
+csl_wild_card,0.0425,100 IM,Daniel Li & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
+csl_wild_card,0.0425,100 Back,Ethan Ekk & Finn Harland,Finn Harland & Omer Wiener,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
 csl_wild_card,0.0425,100 Free,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
-csl_wild_card,0.0425,200 IM,Davi Carvalho & Omer Wiener,Davi Carvalho & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
+csl_wild_card,0.0425,200 IM,Davi Carvalho & Omer Wiener,Ethan Ekk & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
 csl_wild_card,0.0425,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
 csl_wild_card,0.0425,50 Free,Andy Kravchenko & Ethan Harrington,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
-csl_wild_card,0.0425,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Henry McFadden,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
-csl_wild_card,0.0425,200 Free,Ethan Ekk & Henry McFadden,Ethan Ekk & Henry McFadden,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu
-csl_wild_card,0.045,200 Back,Henry McFadden & Omer Wiener,Henry McFadden & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Davi Carvalho & Finn Harland
+csl_wild_card,0.0425,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
+csl_wild_card,0.0425,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu
+csl_wild_card,0.045,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Davi Carvalho & Finn Harland
 csl_wild_card,0.045,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_wild_card,0.045,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen
 csl_wild_card,0.045,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden
-csl_wild_card,0.045,100 IM,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
+csl_wild_card,0.045,100 IM,Daniel Li & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
 csl_wild_card,0.045,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
 csl_wild_card,0.045,100 Free,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
 csl_wild_card,0.045,200 IM,Davi Carvalho & Omer Wiener,Davi Carvalho & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
 csl_wild_card,0.045,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
 csl_wild_card,0.045,50 Free,Andy Kravchenko & Ethan Harrington,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
 csl_wild_card,0.045,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Henry McFadden,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
-csl_wild_card,0.045,200 Free,Ethan Ekk & Henry McFadden,Ethan Ekk & Henry McFadden,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu
-csl_wild_card,0.0475,200 Back,Henry McFadden & Omer Wiener,Henry McFadden & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Davi Carvalho & Finn Harland
+csl_wild_card,0.045,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu
+csl_wild_card,0.0475,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Davi Carvalho & Finn Harland
 csl_wild_card,0.0475,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_wild_card,0.0475,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen
 csl_wild_card,0.0475,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden
-csl_wild_card,0.0475,100 IM,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
-csl_wild_card,0.0475,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
-csl_wild_card,0.0475,100 Free,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
+csl_wild_card,0.0475,100 IM,Daniel Li & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
+csl_wild_card,0.0475,100 Back,Ethan Ekk & Finn Harland,Finn Harland & Omer Wiener,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
+csl_wild_card,0.0475,100 Free,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
 csl_wild_card,0.0475,200 IM,Davi Carvalho & Omer Wiener,Davi Carvalho & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
 csl_wild_card,0.0475,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
 csl_wild_card,0.0475,50 Free,Andy Kravchenko & Ethan Harrington,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
 csl_wild_card,0.0475,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Henry McFadden,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
-csl_wild_card,0.0475,200 Free,Ethan Ekk & Henry McFadden,Ethan Ekk & Henry McFadden,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu
-csl_wild_card,0.05,200 Back,Henry McFadden & Omer Wiener,Henry McFadden & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Davi Carvalho & Finn Harland
+csl_wild_card,0.0475,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu
+csl_wild_card,0.05,200 Back,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Ethan Ekk & Omer Wiener,Davi Carvalho & Finn Harland
 csl_wild_card,0.05,200 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS
 csl_wild_card,0.05,500 Free,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen,Ethan Ekk & Sander Kiær Sørensen
 csl_wild_card,0.05,200 Fly,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden,Gibson Holmes & Henry McFadden
-csl_wild_card,0.05,100 IM,Daniel Li & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
-csl_wild_card,0.05,100 Back,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
+csl_wild_card,0.05,100 IM,Daniel Li & Omer Wiener,Daniel Li & Ethan Harrington,Ethan Harrington & Omer Wiener,Ethan Harrington & Omer Wiener,Omer Wiener & Sander Kiær Sørensen
+csl_wild_card,0.05,100 Back,Ethan Ekk & Finn Harland,Finn Harland & Omer Wiener,Ethan Ekk & Finn Harland,Ethan Ekk & Finn Harland,Davi Carvalho & Finn Harland
 csl_wild_card,0.05,100 Free,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen,Jonathan Tan & Sander Kiær Sørensen,Ethan Harrington & Jonathan Tan,Andy Kravchenko & Nathan Foucu
 csl_wild_card,0.05,200 IM,Davi Carvalho & Omer Wiener,Davi Carvalho & Omer Wiener,Daniel Li & Omer Wiener,Daniel Li & Omer Wiener,Gibson Holmes & Omer Wiener
 csl_wild_card,0.05,100 Breast,Daniel Li & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS,Daniel Li & Evangelos Efrai NTOUMAS,Abram Mueller & Evangelos Efrai NTOUMAS
 csl_wild_card,0.05,50 Free,Andy Kravchenko & Ethan Harrington,Andy Kravchenko & Ethan Harrington,Ethan Harrington & Jonathan Tan,Ethan Harrington & Jonathan Tan,Jonathan Tan & Sander Kiær Sørensen
 csl_wild_card,0.05,100 Fly,Gibson Holmes & Jonathan Tan,Gibson Holmes & Jonathan Tan,Gibson Holmes & Henry McFadden,Gibson Holmes & Jonathan Tan,Davi Carvalho & Ethan Harrington
-csl_wild_card,0.05,200 Free,Ethan Ekk & Henry McFadden,Ethan Ekk & Henry McFadden,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu
+csl_wild_card,0.05,200 Free,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Henry McFadden & Sander Kiær Sørensen,Ethan Ekk & Nathan Foucu

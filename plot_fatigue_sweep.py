@@ -42,7 +42,7 @@ plt.rcParams.update({
 def style(ax, title):
     ax.set_title(title, color=TEXT, fontsize=11, loc="left")
     ax.axvline(FITTED, color=TEXT_2, linestyle="--", linewidth=1, zorder=0)
-    ax.set_xlabel("Fatigue added per race (%)")
+    ax.set_xlabel("Fatigue added per 100-yard race (%)")
     ax.set_xticks(range(0, 6))
 
 
@@ -82,13 +82,13 @@ def lineup_panels(value, ylabel, name, suptitle, sharey):
 
 
 # 1. Points vs fatigue
-lineup_panels(lambda d, c: d[c], "Stanford men's individual points (simulated)", "fig_fatigue_points",
-              f"Stanford's expected points as fatigue increases (half-life {FATIGUE_HALF_LIFE_MIN:.0f} min)",
+lineup_panels(lambda d, c: d[c], "Stanford men's points (simulated)", "fig_fatigue_points",
+              f"Stanford's expected men's points (individual + 4x50 relay + Skins + Super Skins) as fatigue increases (per 100; longer races tire more; half-life {FATIGUE_HALF_LIFE_MIN:.0f} min)",
               sharey=False)
 
 # 2. Points lost to fatigue, relative to each lineup's score at 0%
 lineup_panels(lambda d, c: d[c] - d[c].iloc[0], "Change from 0% fatigue (points)", "fig_fatigue_loss",
-              "Points lost to fatigue: the coaches' lineups barely change; the planners recover part of greedy's loss",
+              "Points lost to fatigue (relays and Skins scored, actual entrants): the coaches lose least; the planners recover part of greedy's loss",
               sharey=True)
 
 # 3. Gain over greedy: rollout and MCTS, one panel per meet
@@ -107,14 +107,14 @@ for ax, (match, meet) in zip(axes, MEETS.items()):
                                                    ("fatigue_greedy_minus_greedy", "Fatigue-aware greedy")]), reverse=True)
     placed = []
     for y_end, label in ends:
-        y_txt = min([y_end] + [p - 0.5 for p in placed])
+        y_txt = min([y_end] + [p - 1.1 for p in placed])
         placed.append(y_txt)
         ax.annotate(label, (d["pct"].iloc[-1], y_txt), xytext=(4, 0), textcoords="offset points",
                     va="center", fontsize=9, color=TEXT)
 axes[0].set_ylabel("Points above greedy")
 axes[0].text(FITTED, 1.0, " fitted 3%", transform=axes[0].get_xaxis_transform(), fontsize=8, color=TEXT_2, va="top")
 fig.legend(*axes[0].get_legend_handles_labels(), loc="upper center", ncol=3, bbox_to_anchor=(0.5, 1.06))
-fig.suptitle("Gain over greedy: MCTS keeps rising; one-step rollout dips; fatigue-aware greedy collapses at the Wild Card",
+fig.suptitle("Gain over greedy grows with fatigue; fatigue-aware greedy loses points at Match #5 by tiring a Skins swimmer",
              x=0.01, y=1.12, ha="left", color=TEXT, fontsize=12)
 fig.tight_layout()
 save(fig, "fig_fatigue_gain")

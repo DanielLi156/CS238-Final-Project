@@ -1,0 +1,968 @@
+{
+ "csl_match_3": {
+  "coaches": {
+   "lineup": [
+    [
+     "Ethan Ekk",
+     "Omer Wiener"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Henry McFadden",
+     "Ray Liu"
+    ],
+    [
+     "Gibson Holmes",
+     "Maxwell Stanislaus"
+    ],
+    [
+     "Ethan Harrington",
+     "Omer Wiener"
+    ],
+    [
+     "Ethan Ekk",
+     "Ray Liu"
+    ],
+    [
+     "Sander Kiær Sørensen",
+     "Nathan Foucu"
+    ],
+    [
+     "Ethan Ekk",
+     "Jason Zhao"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Jonathan Tan",
+     "Ethan Harrington"
+    ],
+    [
+     "Gibson Holmes",
+     "Maxwell Stanislaus"
+    ],
+    [
+     "Henry McFadden",
+     "Sander Kiær Sørensen"
+    ]
+   ],
+   "free": [
+    [
+     "Ethan Harrington",
+     "Jonathan Tan",
+     "Andy Kravchenko",
+     "Nathan Foucu"
+    ],
+    [
+     "Omer Wiener",
+     "Jason Zhao",
+     "Sander Kiær Sørensen",
+     "Henry McFadden"
+    ]
+   ],
+   "super": [
+    [
+     "Ethan Ekk",
+     "Daniel Li",
+     "Ethan Harrington",
+     "Jonathan Tan"
+    ],
+    [
+     "Omer Wiener",
+     "Evangelos Efrai NTOUMAS",
+     "Gibson Holmes",
+     "Nathan Foucu"
+    ]
+   ]
+  },
+  "mcts": {
+   "lineup": [
+    [
+     "Ethan Ekk",
+     "Ray Liu"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Ethan Ekk",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Gibson Holmes",
+     "Henry McFadden"
+    ],
+    [
+     "Gibson Holmes",
+     "Omer Wiener"
+    ],
+    [
+     "Ethan Ekk",
+     "Omer Wiener"
+    ],
+    [
+     "Henry McFadden",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Jason Zhao",
+     "Omer Wiener"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Ethan Harrington",
+     "Jonathan Tan"
+    ],
+    [
+     "Gibson Holmes",
+     "Jonathan Tan"
+    ],
+    [
+     "Henry McFadden",
+     "Sander Kiær Sørensen"
+    ]
+   ],
+   "free": [
+    [
+     "Jonathan Tan",
+     "Nathan Foucu",
+     "Andy Kravchenko",
+     "Ethan Harrington"
+    ],
+    [
+     "Omer Wiener",
+     "Jason Zhao",
+     "Daniel Li",
+     "Sander Kiær Sørensen"
+    ]
+   ],
+   "super": [
+    [
+     "Omer Wiener",
+     "Daniel Li",
+     "Ethan Harrington",
+     "Jonathan Tan"
+    ],
+    [
+     "Ethan Ekk",
+     "Evangelos Efrai NTOUMAS",
+     "Sander Kiær Sørensen",
+     "Nathan Foucu"
+    ]
+   ]
+  },
+  "rollout": {
+   "lineup": [
+    [
+     "Ethan Ekk",
+     "Ray Liu"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Ethan Ekk",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Gibson Holmes",
+     "Henry McFadden"
+    ],
+    [
+     "Gibson Holmes",
+     "Omer Wiener"
+    ],
+    [
+     "Ethan Ekk",
+     "Omer Wiener"
+    ],
+    [
+     "Henry McFadden",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Jason Zhao",
+     "Omer Wiener"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Ethan Harrington",
+     "Jonathan Tan"
+    ],
+    [
+     "Gibson Holmes",
+     "Maxwell Stanislaus"
+    ],
+    [
+     "Henry McFadden",
+     "Sander Kiær Sørensen"
+    ]
+   ],
+   "free": [
+    [
+     "Jonathan Tan",
+     "Nathan Foucu",
+     "Andy Kravchenko",
+     "Ethan Harrington"
+    ],
+    [
+     "Omer Wiener",
+     "Jason Zhao",
+     "Daniel Li",
+     "Sander Kiær Sørensen"
+    ]
+   ],
+   "super": [
+    [
+     "Omer Wiener",
+     "Evangelos Efrai NTOUMAS",
+     "Sander Kiær Sørensen",
+     "Ethan Harrington"
+    ],
+    [
+     "Ethan Ekk",
+     "Daniel Li",
+     "Jonathan Tan",
+     "Nathan Foucu"
+    ]
+   ]
+  },
+  "greedy": {
+   "lineup": [
+    [
+     "Ethan Ekk",
+     "Ray Liu"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Ethan Ekk",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Gibson Holmes",
+     "Henry McFadden"
+    ],
+    [
+     "Ethan Harrington",
+     "Omer Wiener"
+    ],
+    [
+     "Ethan Ekk",
+     "Omer Wiener"
+    ],
+    [
+     "Henry McFadden",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Jason Zhao",
+     "Omer Wiener"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Ethan Harrington",
+     "Jonathan Tan"
+    ],
+    [
+     "Jonathan Tan",
+     "Maxwell Stanislaus"
+    ],
+    [
+     "Henry McFadden",
+     "Sander Kiær Sørensen"
+    ]
+   ],
+   "free": [
+    [
+     "Jonathan Tan",
+     "Nathan Foucu",
+     "Andy Kravchenko",
+     "Ethan Harrington"
+    ],
+    [
+     "Sander Kiær Sørensen",
+     "Omer Wiener",
+     "Jason Zhao",
+     "Henry McFadden"
+    ]
+   ],
+   "super": [
+    [
+     "Ethan Ekk",
+     "Evangelos Efrai NTOUMAS",
+     "Sander Kiær Sørensen",
+     "Ethan Harrington"
+    ],
+    [
+     "Omer Wiener",
+     "Daniel Li",
+     "Jonathan Tan",
+     "Nathan Foucu"
+    ]
+   ]
+  }
+ },
+ "csl_match_5": {
+  "coaches": {
+   "lineup": [
+    [
+     "Ethan Ekk",
+     "Omer Wiener"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Henry McFadden",
+     "Davi Carvalho"
+    ],
+    [
+     "Gibson Holmes",
+     "Maxwell Stanislaus"
+    ],
+    [
+     "Omer Wiener",
+     "Ethan Harrington"
+    ],
+    [
+     "Finn Harland",
+     "Ethan Ekk"
+    ],
+    [
+     "Sander Kiær Sørensen",
+     "Henry McFadden"
+    ],
+    [
+     "Ethan Ekk",
+     "Davi Carvalho"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Jonathan Tan",
+     "Ethan Harrington"
+    ],
+    [
+     "Gibson Holmes",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Henry McFadden",
+     "Jason Zhao"
+    ]
+   ],
+   "free": [
+    [
+     "Ethan Harrington",
+     "Jonathan Tan",
+     "Nathan Foucu",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Finn Harland",
+     "Omer Wiener",
+     "Jason Zhao",
+     "Henry McFadden"
+    ]
+   ],
+   "super": [
+    [
+     "Ethan Ekk",
+     "Daniel Li",
+     "Ethan Harrington",
+     "Nathan Foucu"
+    ],
+    [
+     "Finn Harland",
+     "Evangelos Efrai NTOUMAS",
+     "Jason Zhao",
+     "Sander Kiær Sørensen"
+    ]
+   ]
+  },
+  "mcts": {
+   "lineup": [
+    [
+     "Davi Carvalho",
+     "Ethan Ekk"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Ethan Ekk",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Gibson Holmes",
+     "Henry McFadden"
+    ],
+    [
+     "Omer Wiener",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Ethan Ekk",
+     "Finn Harland"
+    ],
+    [
+     "Henry McFadden",
+     "Nathan Foucu"
+    ],
+    [
+     "Daniel Li",
+     "Omer Wiener"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Ethan Harrington",
+     "Jonathan Tan"
+    ],
+    [
+     "Gibson Holmes",
+     "Jonathan Tan"
+    ],
+    [
+     "Henry McFadden",
+     "Jason Zhao"
+    ]
+   ],
+   "free": [
+    [
+     "Ethan Harrington",
+     "Henry McFadden",
+     "Omer Wiener",
+     "Jonathan Tan"
+    ],
+    [
+     "Daniel Li",
+     "Sander Kiær Sørensen",
+     "Maxwell Stanislaus",
+     "Jason Zhao"
+    ]
+   ],
+   "super": [
+    [
+     "Finn Harland",
+     "Daniel Li",
+     "Ethan Harrington",
+     "Henry McFadden"
+    ],
+    [
+     "Davi Carvalho",
+     "Evangelos Efrai NTOUMAS",
+     "Gibson Holmes",
+     "Jonathan Tan"
+    ]
+   ]
+  },
+  "rollout": {
+   "lineup": [
+    [
+     "Davi Carvalho",
+     "Ethan Ekk"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Maxwell Stanislaus",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Gibson Holmes",
+     "Henry McFadden"
+    ],
+    [
+     "Omer Wiener",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Ethan Ekk",
+     "Finn Harland"
+    ],
+    [
+     "Henry McFadden",
+     "Nathan Foucu"
+    ],
+    [
+     "Ethan Ekk",
+     "Omer Wiener"
+    ],
+    [
+     "Daniel Li",
+     "Omer Wiener"
+    ],
+    [
+     "Ethan Harrington",
+     "Jonathan Tan"
+    ],
+    [
+     "Gibson Holmes",
+     "Jonathan Tan"
+    ],
+    [
+     "Henry McFadden",
+     "Jason Zhao"
+    ]
+   ],
+   "free": [
+    [
+     "Ethan Harrington",
+     "Henry McFadden",
+     "Omer Wiener",
+     "Jonathan Tan"
+    ],
+    [
+     "Daniel Li",
+     "Sander Kiær Sørensen",
+     "Maxwell Stanislaus",
+     "Jason Zhao"
+    ]
+   ],
+   "super": [
+    [
+     "Finn Harland",
+     "Daniel Li",
+     "Ethan Harrington",
+     "Henry McFadden"
+    ],
+    [
+     "Davi Carvalho",
+     "Evangelos Efrai NTOUMAS",
+     "Gibson Holmes",
+     "Jonathan Tan"
+    ]
+   ]
+  },
+  "greedy": {
+   "lineup": [
+    [
+     "Ethan Ekk",
+     "Omer Wiener"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Ethan Ekk",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Gibson Holmes",
+     "Henry McFadden"
+    ],
+    [
+     "Ethan Harrington",
+     "Omer Wiener"
+    ],
+    [
+     "Ethan Ekk",
+     "Finn Harland"
+    ],
+    [
+     "Ethan Harrington",
+     "Henry McFadden"
+    ],
+    [
+     "Daniel Li",
+     "Omer Wiener"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Ethan Harrington",
+     "Jonathan Tan"
+    ],
+    [
+     "Gibson Holmes",
+     "Jonathan Tan"
+    ],
+    [
+     "Henry McFadden",
+     "Jason Zhao"
+    ]
+   ],
+   "free": [
+    [
+     "Ethan Harrington",
+     "Henry McFadden",
+     "Omer Wiener",
+     "Jonathan Tan"
+    ],
+    [
+     "Ethan Ekk",
+     "Daniel Li",
+     "Sander Kiær Sørensen",
+     "Jason Zhao"
+    ]
+   ],
+   "super": [
+    [
+     "Finn Harland",
+     "Daniel Li",
+     "Ethan Harrington",
+     "Jonathan Tan"
+    ],
+    [
+     "Davi Carvalho",
+     "Evangelos Efrai NTOUMAS",
+     "Gibson Holmes",
+     "Henry McFadden"
+    ]
+   ]
+  }
+ },
+ "csl_wild_card": {
+  "coaches": {
+   "lineup": [
+    [
+     "Davi Carvalho",
+     "Finn Harland"
+    ],
+    [
+     "Evangelos Efrai NTOUMAS",
+     "Daniel Li"
+    ],
+    [
+     "Ethan Ekk",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Gibson Holmes",
+     "Henry McFadden"
+    ],
+    [
+     "Omer Wiener",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Finn Harland",
+     "Davi Carvalho"
+    ],
+    [
+     "Nathan Foucu",
+     "Andy Kravchenko"
+    ],
+    [
+     "Gibson Holmes",
+     "Omer Wiener"
+    ],
+    [
+     "Evangelos Efrai NTOUMAS",
+     "Abram Mueller"
+    ],
+    [
+     "Jonathan Tan",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Ethan Harrington",
+     "Davi Carvalho"
+    ],
+    [
+     "Ethan Ekk",
+     "Nathan Foucu"
+    ]
+   ],
+   "free": [
+    [
+     "Ethan Harrington",
+     "Jonathan Tan",
+     "Andy Kravchenko",
+     "Nathan Foucu"
+    ],
+    [
+     "Omer Wiener",
+     "Finn Harland",
+     "Abram Mueller",
+     "Ethan Ekk"
+    ]
+   ],
+   "super": [
+    [
+     "Ethan Ekk",
+     "Daniel Li",
+     "Ethan Harrington",
+     "Henry McFadden"
+    ],
+    [
+     "Finn Harland",
+     "Abram Mueller",
+     "Jonathan Tan",
+     "Andy Kravchenko"
+    ]
+   ]
+  },
+  "mcts": {
+   "lineup": [
+    [
+     "Henry McFadden",
+     "Omer Wiener"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Ethan Ekk",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Gibson Holmes",
+     "Henry McFadden"
+    ],
+    [
+     "Ethan Harrington",
+     "Omer Wiener"
+    ],
+    [
+     "Ethan Ekk",
+     "Finn Harland"
+    ],
+    [
+     "Jonathan Tan",
+     "Nathan Foucu"
+    ],
+    [
+     "Ethan Ekk",
+     "Omer Wiener"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Ethan Harrington",
+     "Jonathan Tan"
+    ],
+    [
+     "Gibson Holmes",
+     "Jonathan Tan"
+    ],
+    [
+     "Henry McFadden",
+     "Sander Kiær Sørensen"
+    ]
+   ],
+   "free": [
+    [
+     "Ethan Harrington",
+     "Andy Kravchenko",
+     "Finn Harland",
+     "Jonathan Tan"
+    ],
+    [
+     "Daniel Li",
+     "Sander Kiær Sørensen",
+     "Abram Mueller",
+     "Omer Wiener"
+    ]
+   ],
+   "super": [
+    [
+     "Davi Carvalho",
+     "Daniel Li",
+     "Gibson Holmes",
+     "Jonathan Tan"
+    ],
+    [
+     "Finn Harland",
+     "Evangelos Efrai NTOUMAS",
+     "Ethan Harrington",
+     "Andy Kravchenko"
+    ]
+   ]
+  },
+  "rollout": {
+   "lineup": [
+    [
+     "Henry McFadden",
+     "Omer Wiener"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Ethan Ekk",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Gibson Holmes",
+     "Henry McFadden"
+    ],
+    [
+     "Ethan Harrington",
+     "Omer Wiener"
+    ],
+    [
+     "Ethan Ekk",
+     "Finn Harland"
+    ],
+    [
+     "Jonathan Tan",
+     "Nathan Foucu"
+    ],
+    [
+     "Davi Carvalho",
+     "Omer Wiener"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Ethan Harrington",
+     "Jonathan Tan"
+    ],
+    [
+     "Gibson Holmes",
+     "Jonathan Tan"
+    ],
+    [
+     "Ethan Ekk",
+     "Henry McFadden"
+    ]
+   ],
+   "free": [
+    [
+     "Ethan Harrington",
+     "Andy Kravchenko",
+     "Finn Harland",
+     "Jonathan Tan"
+    ],
+    [
+     "Daniel Li",
+     "Sander Kiær Sørensen",
+     "Abram Mueller",
+     "Omer Wiener"
+    ]
+   ],
+   "super": [
+    [
+     "Davi Carvalho",
+     "Daniel Li",
+     "Gibson Holmes",
+     "Jonathan Tan"
+    ],
+    [
+     "Finn Harland",
+     "Evangelos Efrai NTOUMAS",
+     "Ethan Harrington",
+     "Andy Kravchenko"
+    ]
+   ]
+  },
+  "greedy": {
+   "lineup": [
+    [
+     "Ethan Ekk",
+     "Omer Wiener"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Ethan Ekk",
+     "Sander Kiær Sørensen"
+    ],
+    [
+     "Gibson Holmes",
+     "Henry McFadden"
+    ],
+    [
+     "Ethan Harrington",
+     "Omer Wiener"
+    ],
+    [
+     "Ethan Ekk",
+     "Finn Harland"
+    ],
+    [
+     "Ethan Harrington",
+     "Jonathan Tan"
+    ],
+    [
+     "Daniel Li",
+     "Omer Wiener"
+    ],
+    [
+     "Daniel Li",
+     "Evangelos Efrai NTOUMAS"
+    ],
+    [
+     "Ethan Harrington",
+     "Jonathan Tan"
+    ],
+    [
+     "Gibson Holmes",
+     "Jonathan Tan"
+    ],
+    [
+     "Henry McFadden",
+     "Sander Kiær Sørensen"
+    ]
+   ],
+   "free": [
+    [
+     "Ethan Harrington",
+     "Andy Kravchenko",
+     "Finn Harland",
+     "Jonathan Tan"
+    ],
+    [
+     "Ethan Ekk",
+     "Daniel Li",
+     "Sander Kiær Sørensen",
+     "Omer Wiener"
+    ]
+   ],
+   "super": [
+    [
+     "Finn Harland",
+     "Daniel Li",
+     "Ethan Harrington",
+     "Jonathan Tan"
+    ],
+    [
+     "Davi Carvalho",
+     "Evangelos Efrai NTOUMAS",
+     "Gibson Holmes",
+     "Andy Kravchenko"
+    ]
+   ]
+  }
+ }
+}

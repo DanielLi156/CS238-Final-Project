@@ -19,9 +19,15 @@ from itertools import combinations
 import numpy as np
 
 from csl_rules import INDIVIDUAL_POINTS, jackpot_threshold, score_race_batch
+from relays_skins import RelaySkinsScorer
+
+# Also score the men's 4x50 Free Relay, Skins and Super Skins (actual entrants, fatigue
+# from the lineup). False = individual events only (the earlier model).
+SCORE_RELAYS_SKINS = True
+import first_model as fm
 from first_model import (
     CSL_DF, FATIGUE_PER_RACE, MATCHES, MEN_INDIVIDUAL_EVENT_OBJS, MEN_INDIVIDUAL_EVENTS, actual_lineup, base_times,
-    eligible_swimmers, fatigue_penalties, greedy_lineup, opponent_entries,
+    eligible_swimmers, fatigue_penalties, fixed_swims, greedy_lineup, opponent_entries,
 )
 
 
@@ -34,21 +40,36 @@ class EventScorer:
     """
 
     def __init__(self, match: str, times: dict[str, dict[str, float]],
-                 n_sims: int = 200, noise: float = 0.01, seed: int = 0):
+                 n_sims: int = 200, noise: float | None = None, seed: int = 0, relays_skins: bool | None = None):
+        # noise = sd for Stanford's predicted times; opponents' actual times get fm.OPPONENT_NOISE
+        noise = fm.STANFORD_NOISE if noise is None else noise
         rng = np.random.default_rng(seed)
+        relays_skins = SCORE_RELAYS_SKINS if relays_skins is None else relays_skins
         self.times, self.n_sims = times, n_sims
         opponents = opponent_entries(match)
         self.opponents = []  # per event: [(team, swimmer, times over sims or None)]
         for event in MEN_INDIVIDUAL_EVENTS:
             self.opponents.append([
-                (team, s, None if t is None else t * (1 + rng.normal(0, noise, n_sims)))
+                (team, s, None if t is None else t * (1 + rng.normal(0, fm.OPPONENT_NOISE, n_sims)))
                 for team, s, t in opponents.get(event, [])
             ])
         self.noise = {
             (k, s): 1 + rng.normal(0, noise, n_sims)
             for k in range(len(MEN_INDIVIDUAL_EVENTS)) for s in sorted(times)
         }
+        # Swimmer-day form: one draw per Stanford swimmer, shared by all of their swims
+        self.day = {s: 1 + rng.normal(0, fm.SWIMMER_DAY_NOISE, n_sims) for s in sorted(times)}
+        self.noise = {key: v * self.day[key[1]] for key, v in self.noise.items()}
         self.cache: dict[tuple, np.ndarray] = {}
+        # Relay / Skins / Super Skins points (actual entrants, lineup-dependent fatigue),
+        # on their own draws so the individual-event draws are unchanged
+        self.relays_skins = RelaySkinsScorer(match, times, n_sims, noise, seed=seed + 1000, day=self.day) if relays_skins else None
+
+    def extra(self, lineup, per_race: float = FATIGUE_PER_RACE) -> np.ndarray:
+        """Stanford's relay + Skins + Super Skins points over the draws (0 if not scored)."""
+        if self.relays_skins is None:
+            return np.zeros(self.n_sims)
+        return self.relays_skins.total(lineup, per_race)
 
     def points(self, k: int, pair: tuple[str, ...], penalties: dict[str, float]) -> np.ndarray:
         """Stanford's points in event k over the n_sims draws (array of length n_sims)."""
@@ -71,7 +92,7 @@ class EventScorer:
 
 
 def rollout_lineup(
-    match: str, times: dict[str, dict[str, float]], n_sims: int = 200, noise: float = 0.01,
+    match: str, times: dict[str, dict[str, float]], n_sims: int = 200, noise: float | None = None,
     seed: int = 0, verbose: bool = False, per_race: float = FATIGUE_PER_RACE,
 ) -> list[tuple[str, ...]]:
     """Rollout policy: at each event, enter the legal pair with the highest estimated Q.
@@ -79,6 +100,7 @@ def rollout_lineup(
     per_race: fatigue added per race (see first_model.fatigue_penalties); 0 = no fatigue.
     """
     scorer = EventScorer(match, times, n_sims, noise, seed)
+    fixed = fixed_swims(match)  # actual relay legs / Skins rounds: fixed fatigue sources
     n_events = len(MEN_INDIVIDUAL_EVENTS)
     lineup: list[tuple[str, ...]] = []
     counts: dict[str, int] = {}
@@ -91,8 +113,9 @@ def rollout_lineup(
             for s in action:
                 after[s] = after.get(s, 0) + 1
             full = lineup + [action] + greedy_lineup(times, start=k + 1, counts=after)
-            penalties = fatigue_penalties(full, per_race=per_race)
+            penalties = fatigue_penalties(full, per_race=per_race, fixed=fixed)
             q = sum(scorer.points(j, full[j], penalties[j]).mean() for j in range(k, n_events))
+            q += scorer.extra(full, per_race).mean()
             q_values.append((q, action))
         q_values.sort(key=lambda qa: -qa[0])
         best = q_values[0][1]
@@ -119,8 +142,9 @@ def evaluate(
     scorer = scorer or EventScorer(match, times, n_sims, seed=seed)
     out = {}
     for name, lineup in lineups.items():
-        penalties = fatigue_penalties(lineup, per_race=per_race)
+        penalties = fatigue_penalties(lineup, per_race=per_race, fixed=fixed_swims(match))
         out[name] = sum(scorer.points(k, lineup[k], penalties[k]) for k in range(len(lineup)))
+        out[name] = out[name] + scorer.extra(lineup, per_race)
     return out
 
 

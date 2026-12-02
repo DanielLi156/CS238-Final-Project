@@ -32,7 +32,7 @@ from itertools import combinations
 
 from first_model import (
     CSL_DF, FATIGUE_PER_RACE, MATCHES, MEN_INDIVIDUAL_EVENTS, actual_lineup, base_times,
-    eligible_swimmers, fatigue_greedy_lineup, fatigue_penalties, greedy_lineup,
+    eligible_swimmers, fatigue_greedy_lineup, fatigue_penalties, fixed_swims, greedy_lineup,
 )
 from rollout import EventScorer, evaluate, rollout_lineup
 
@@ -58,9 +58,11 @@ class MCTSPlanner:
                  c=UCB_C, backup=BACKUP):
         self.times, self.per_race, self.top, self.c, self.backup = times, per_race, top, c, backup
         self.scorer = EventScorer(match, times, n_sims, seed=seed)
+        self.fixed = fixed_swims(match)  # actual relay legs / Skins rounds: fixed fatigue sources
         self._expected: dict = {}
         self._greedy: dict = {}
         self._values: dict = {}
+        self._extra: dict = {}
 
     def actions(self, event_idx, counts):
         """Pairs from the `top` fastest eligible swimmers, fastest pairs first."""
@@ -79,7 +81,7 @@ class MCTSPlanner:
         """Expected Stanford points in each event of a full lineup (with fatigue)."""
         key = tuple(tuple(sorted(p)) for p in lineup)
         if key not in self._values:
-            penalties = fatigue_penalties(list(lineup), per_race=self.per_race)
+            penalties = fatigue_penalties(list(lineup), per_race=self.per_race, fixed=self.fixed)
             vals = []
             for k, (pair, pen) in enumerate(zip(lineup, penalties)):
                 pkey = (k,) + tuple(sorted((s, round(pen.get(s, 0.0), 6)) for s in pair))
@@ -88,6 +90,13 @@ class MCTSPlanner:
                 vals.append(self._expected[pkey])
             self._values[key] = vals
         return self._values[key]
+
+    def extra_value(self, lineup):
+        """Expected relay + Skins + Super Skins points of a full lineup (cached)."""
+        key = tuple(tuple(sorted(p)) for p in lineup)
+        if key not in self._extra:
+            self._extra[key] = float(self.scorer.extra(list(lineup), self.per_race).mean())
+        return self._extra[key]
 
     def search(self, root_event, prefix, counts, iterations):
         """Run MCTS from `root_event`; returns (most-visited action, root node)."""
@@ -121,7 +130,7 @@ class MCTSPlanner:
                 path.append(node)
             # 3. Rollout: greedy completion, valued from the root event on
             full = node.prefix + self._completion(node.event, node.counts) if node.event < N_EVENTS else node.prefix
-            value = sum(self.event_values(full)[root_event:])
+            value = sum(self.event_values(full)[root_event:]) + self.extra_value(full)
             lo, hi = min(lo, value), max(hi, value)
             # 4. Backpropagation
             for n in path:
@@ -160,7 +169,7 @@ if __name__ == "__main__":
         times = base_times(match)
         print(f"\n=== {match} ===")
         lineups = {"actual": actual_lineup(match), "greedy": greedy_lineup(times),
-                   "fatigue_greedy": fatigue_greedy_lineup(times)}
+                   "fatigue_greedy": fatigue_greedy_lineup(times, fixed=fixed_swims(match))}
         start = time.time()
         lineups["rollout"] = rollout_lineup(match, times)
         timing = {"rollout": time.time() - start}

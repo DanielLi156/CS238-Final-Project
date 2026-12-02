@@ -1,0 +1,46 @@
+match,event,real,sim_mean,sim_p10,sim_p90,pit,in_80pct_interval,stanford_dsq
+csl_match_3,200 Back,17.0,15.93,11.0,21.0,0.621,True,False
+csl_match_3,200 Breast,12.0,17.55,13.0,25.0,0.038,False,False
+csl_match_3,500 Free,6.0,7.41,5.0,11.0,0.214,True,False
+csl_match_3,4x50 Free Relay,10.0,26.52,20.0,30.0,0.0,False,True
+csl_match_3,200 Fly,10.0,11.91,7.0,19.0,0.389,True,False
+csl_match_3,100 IM,12.0,7.89,5.0,11.0,0.943,False,False
+csl_match_3,100 Back,7.0,5.96,3.0,9.0,0.705,True,False
+csl_match_3,100 Free,15.0,13.97,8.0,19.0,0.66,True,False
+csl_match_3,Skins,33.0,34.1,19.5,48.0,0.454,True,False
+csl_match_3,200 IM,12.0,11.99,9.0,16.0,0.647,True,False
+csl_match_3,100 Breast,7.0,13.0,9.0,17.0,0.036,False,False
+csl_match_3,50 Free,11.0,15.96,11.0,22.0,0.08,False,False
+csl_match_3,100 Fly,8.0,9.41,5.0,14.0,0.401,True,False
+csl_match_3,200 Free,12.0,19.92,13.0,26.0,0.056,False,False
+csl_match_3,Super Skins,82.0,112.6,92.0,126.0,0.048,False,False
+csl_match_5,200 Back,6.0,10.18,6.0,14.0,0.086,False,False
+csl_match_5,200 Breast,8.0,9.07,6.0,12.0,0.428,True,False
+csl_match_5,500 Free,6.0,4.54,2.0,7.0,0.753,True,False
+csl_match_5,4x50 Free Relay,12.0,10.95,8.0,14.0,0.647,True,False
+csl_match_5,200 Fly,9.0,9.84,6.0,14.0,0.417,True,False
+csl_match_5,100 IM,3.0,4.73,2.0,7.5,0.125,True,False
+csl_match_5,100 Back,7.0,10.44,7.0,15.0,0.081,False,False
+csl_match_5,100 Free,6.0,9.02,5.0,13.0,0.217,True,False
+csl_match_5,Skins,20.0,32.97,16.0,48.0,0.137,True,False
+csl_match_5,200 IM,7.0,7.95,5.0,12.0,0.405,True,False
+csl_match_5,100 Breast,10.0,5.23,3.0,8.0,0.958,False,False
+csl_match_5,50 Free,4.0,6.81,0.0,11.0,0.216,True,False
+csl_match_5,100 Fly,5.0,6.62,3.0,10.0,0.373,True,False
+csl_match_5,200 Free,11.0,15.42,10.0,22.0,0.146,True,False
+csl_match_5,Super Skins,56.0,42.44,16.0,66.0,0.711,True,False
+csl_wild_card,200 Back,6.5,2.77,0.0,6.0,0.942,False,False
+csl_wild_card,200 Breast,6.0,8.21,5.0,12.0,0.181,True,False
+csl_wild_card,500 Free,13.0,15.35,11.0,19.0,0.217,True,False
+csl_wild_card,4x50 Free Relay,10.0,16.68,12.0,22.0,0.029,False,True
+csl_wild_card,200 Fly,10.0,12.94,9.0,16.0,0.154,True,False
+csl_wild_card,100 IM,6.0,3.95,2.0,6.0,0.85,True,False
+csl_wild_card,100 Back,10.0,6.56,4.0,10.0,0.904,False,False
+csl_wild_card,100 Free,8.0,7.23,3.0,12.0,0.648,True,False
+csl_wild_card,Skins,26.0,38.3,19.0,57.0,0.192,True,False
+csl_wild_card,200 IM,11.0,11.31,8.0,15.0,0.446,True,False
+csl_wild_card,100 Breast,8.0,7.77,4.0,11.0,0.565,True,False
+csl_wild_card,50 Free,7.0,5.0,0.0,7.0,0.716,True,False
+csl_wild_card,100 Fly,5.0,5.82,3.0,10.0,0.394,True,False
+csl_wild_card,200 Free,9.0,9.22,5.0,14.0,0.478,True,False
+csl_wild_card,Super Skins,88.0,116.29,84.0,144.0,0.119,True,True

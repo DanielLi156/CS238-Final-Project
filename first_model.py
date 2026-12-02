@@ -130,12 +130,16 @@ rng = np.random.default_rng()
 # Men's individual events in meet order (Skins/relays excluded)
 MEN_INDIVIDUAL_EVENT_OBJS = [e for e in EVENTS if e.gender == Gender.MEN and e.kind == Kind.INDIVIDUAL]
 MEN_INDIVIDUAL_EVENTS = [e.name for e in MEN_INDIVIDUAL_EVENT_OBJS]
+FIFTY_EVENTS = ["50 Back", "50 Breast", "50 Fly"]  # extra 50s needed for relay legs and Skins (50 Free is a CSL event)
 
 
 # Related events a missing CSL event can be predicted from (same stroke, neighbouring
 # distance; IM from IM). All times are SCY or converted to SCY.
 EVENT_SOURCES = {
     "50 Free": ["100 Free"],
+    "50 Back": ["100 Back"],      # 50s of each stroke: relay legs and Skins rounds
+    "50 Breast": ["100 Breast"],
+    "50 Fly": ["100 Fly"],
     "100 Free": ["50 Free", "200 Free"],
     "200 Free": ["100 Free", "500 Free"],
     "500 Free": ["200 Free", "1000 Free", "1650 Free"],
@@ -178,6 +182,39 @@ def fit_event_ratios(swims: pd.DataFrame, cutoff: str = FACTOR_FIT_CUTOFF) -> di
 
 EVENT_RATIOS = fit_event_ratios(SWIMS)
 
+IM_STROKES = ["Fly", "Back", "Breast", "Free"]
+
+
+def fit_im_from_fifties(swims: pd.DataFrame, cutoff: str = FACTOR_FIT_CUTOFF) -> dict[tuple[str, ...], tuple[float, float]]:
+    """{strokes: (ratio, spread)} with 100 IM ~= ratio * sum of the swimmer's 50s in `strokes`.
+
+    The 100 IM is one 25 of each stroke, so the sum of the four 50s is the natural
+    predictor; subsets of 2-3 strokes cover swimmers with a stroke missing. A 50 with no
+    time is filled from the 100 of that stroke (EVENT_RATIOS), as base_times does. Same
+    pairing as fit_event_ratios: best times per swimmer, season and rest level; median
+    ratio, robust spread of the log ratio. Subsets with < 10 pairs are skipped.
+    """
+    from itertools import combinations
+    df = pd.concat([swims[swims["course"] == "SCY"], converted_swims(swims)])
+    df = df[df["date"] < cutoff].copy()
+    df["taper"] = df["label"].eq("taper")
+    best = df.groupby(["swimmer", "season", "taper", "event"])["seconds"].min().unstack("event")
+    for st in IM_STROKES:
+        best[st] = best[f"50 {st}"].fillna(best[f"100 {st}"] * EVENT_RATIOS[(f"50 {st}", f"100 {st}")][0])
+    out = {}
+    for k in (4, 3, 2):
+        for sub in combinations(IM_STROKES, k):
+            pairs = best[["100 IM", *sub]].dropna()
+            if len(pairs) < 10:
+                continue
+            log_r = np.log(pairs["100 IM"] / pairs[list(sub)].sum(axis=1))
+            med = float(log_r.median())
+            out[sub] = (float(np.exp(med)), 1.4826 * float((log_r - med).abs().median()))
+    return out
+
+
+IM_FROM_FIFTIES = fit_im_from_fifties(SWIMS)
+
 
 def meet_roster(match: str) -> set[str]:
     """Stanford men who swam in `match` (any individual event, Skins, or relay leg)."""
@@ -188,7 +225,7 @@ def meet_roster(match: str) -> set[str]:
 
 
 def base_times(
-    match: str, cross_event: bool = True, window_days: int = RECENT_WINDOW_DAYS,
+    match: str, cross_event: bool = True, window_days: int = RECENT_WINDOW_DAYS, im_from_fifties: bool = True,
 ) -> dict[str, dict[str, float]]:
     """{swimmer: {event: base time}} for the Stanford men on `match`'s roster.
 
@@ -199,9 +236,13 @@ def base_times(
       1. this season (non-taper swims since SEASON_START): the fastest
       2. the fastest adjusted time within `window_days` before the meet
       3. the fastest adjusted time ever
-    If cross_event, a men's CSL individual event with no time is then predicted from a
+    If cross_event, a men's CSL individual event (or a 50 Back / Breast / Fly, for relay legs
+    and Skins) with no time is then predicted from a
     related event: that event's base time * EVENT_RATIOS ratio, using the related event
     with the smallest spread (no chaining).
+    100 IM (if im_from_fifties): a 100 IM time older than the window is dropped; a missing
+    100 IM is predicted from the swimmer's 50s (_im_estimate, IM_FROM_FIFTIES); if no 50s,
+    the old 100 IM time, else the 200 IM * ratio.
     No time at all = not eligible.
     """
     roster = meet_roster(match)
@@ -215,24 +256,49 @@ def base_times(
     swims["recent"] = swims["date"] >= window_start
 
     times: dict[str, dict[str, float]] = {s: {} for s in roster}
+    stale: set[tuple[str, str]] = set()   # (swimmer, event) whose time is older than the window (rule 3)
     for (s, event), group in swims.groupby(["swimmer", "event"]):
         for mask in (group["this_season"], group["recent"]):
             if mask.any():
                 group = group[mask]
                 break
+        else:
+            stale.add((s, event))
         times[s][event] = float(group["adjusted"].min())
     if cross_event:
         for s in roster:
             direct = dict(times[s])
-            for target in MEN_INDIVIDUAL_EVENTS:
-                if target in direct:
+            if (s, "100 IM") in stale and im_from_fifties:
+                del direct["100 IM"]        # old 100 IMs (mostly age-group swims) give way to the 50s rule
+            for target in MEN_INDIVIDUAL_EVENTS + FIFTY_EVENTS:
+                if target in direct or target == "100 IM":
                     continue
                 options = [(EVENT_RATIOS[(target, src)], src) for src in EVENT_SOURCES[target]
                            if src in direct and (target, src) in EVENT_RATIOS]
                 if options:
                     (ratio, _), src = min(options, key=lambda o: o[0][1])
                     times[s][target] = direct[src] * ratio
+            if "100 IM" not in direct:
+                im = _im_estimate(times[s]) if im_from_fifties else None
+                if im is None and (s, "100 IM") in stale:
+                    im = times[s]["100 IM"]          # keep the old time if no 50s
+                if im is None and "200 IM" in direct and ("100 IM", "200 IM") in EVENT_RATIOS:
+                    im = direct["200 IM"] * EVENT_RATIOS[("100 IM", "200 IM")][0]
+                if im is not None:
+                    times[s]["100 IM"] = im
     return times
+
+
+def _im_estimate(t: dict[str, float]) -> float | None:
+    """100 IM from the swimmer's 50s (direct or filled from 100s): all four strokes if
+    available, else the available 2-3 stroke subset with the smallest spread."""
+    have = {st for st in IM_STROKES if f"50 {st}" in t}
+    options = [(spread, ratio, sub) for sub, (ratio, spread) in IM_FROM_FIFTIES.items() if set(sub) <= have]
+    if not options:
+        return None
+    full = [o for o in options if len(o[2]) == 4]
+    _, ratio, sub = full[0] if full else min(options)
+    return ratio * sum(t[f"50 {st}"] for st in sub)
 
 
 # ---------------------------------------------------------------------------
@@ -246,11 +312,39 @@ def base_times(
 # who swam the same event at 2+ meets; log(time) = swimmer-event effect + per_race * unit
 # penalty, grid over half-life. Best fit: 10 min, 3.0% (SE 1.1%); 15 min / 1.8% and
 # 20 min / 1.2% fit almost as well.
-FATIGUE_PER_RACE = 0.03
-FATIGUE_HALF_LIFE_MIN = 10.0
+# Calibration (current): refitted jointly with distance scaling and the relay / Skins 50s of
+# every team on each swimmer's clock (grid over half-life 10-45 min and exponent 0-0.75):
+# best fit half-life 20 min, 1.5% per 100 (SE 0.15%), exponent 0.5 (SSE 505.5 vs 512.5 at
+# 10 min / 3.1%, ~5 log-likelihood units). With a 50's load free, 0.6-1.0 fit equally well,
+# so the distance rule (0.71) stays. The 20-min model also matches the Skins round-to-round
+# slowdowns better (predicts ~0.9 / 1.8 / 2.5% at rounds 2-4 vs real 1-2%; 10 min: 1.7 / 3.0 / 4.0%).
+FATIGUE_PER_RACE = 0.015
+FATIGUE_HALF_LIFE_MIN = 20.0
+# Longer races tire more: a race adds FATIGUE_PER_RACE * (distance / 100) ** FATIGUE_DISTANCE_EXP,
+# so FATIGUE_PER_RACE is the fatigue from a 100. Refitted with relay legs and Skins rounds on
+# every swimmer's clock (same 1,238 swims, swimmer-event effects): exponent 0.5 fits best at
+# every half-life from 10 to 45 min (half-life 10: 3.1% per 100, SE 0.3%). So a 50 adds 0.71x,
+# a 200 1.41x and a 500 2.24x a 100's fatigue. 0 = every race adds the same (the old model).
+FATIGUE_DISTANCE_EXP = 0.5
 CHANGEOVER_MIN = 2.0          # time between events (introductions, clearing lanes)
 SKINS_ROUND_GAP_MIN = 3.0     # rest between Skins / Super Skins rounds
 SKINS_ROUNDS = 4
+
+# Simulator noise (sd as a fraction of the time), calibrated:
+#   STANFORD_NOISE: Stanford's times are predictions; the sd of log(actual / predicted) over
+#     the coaches' 72 actual CSL entries (with fatigue) is 1.8% (robust 1.65%), with almost no
+#     shared meet-level part (~0.3%). Also used for opponents' estimated (counterfactual)
+#     Skins entrants.
+#     Part of that error is shared by one swimmer's swims at a meet (a good or bad day):
+#     random-effects split over the 40 swimmer-meet groups: swimmer-day sd 0.93%, per-swim
+#     sd 1.53% (ICC 0.27, F test p = 0.07). So each Stanford swim gets
+#     (1 + SWIMMER_DAY_NOISE draw, shared by all of that swimmer's swims in that simulated
+#     meet: individual events, relay legs, Skins and Super Skins rounds) x (1 + STANFORD_NOISE draw).
+#   OPPONENT_NOISE: opponents' times are what they actually swam; race-to-race variability of
+#     the same swimmer in the same event at different CSL meets is 0.9% (men 1.0%).
+STANFORD_NOISE = 0.015
+SWIMMER_DAY_NOISE = 0.009
+OPPONENT_NOISE = 0.01
 
 
 def _typical_race_minutes() -> dict[tuple[str, str], float]:
@@ -272,9 +366,12 @@ def _typical_race_minutes() -> dict[tuple[str, str], float]:
     return {k: float(np.median(v)) * 1.05 / 60 for k, v in out.items()}
 
 
+RACE_MIN = _typical_race_minutes()
+
+
 def event_start_minutes() -> dict[tuple[str, str], float]:
     """{(gender, event name): start time in minutes from the start of the meet}, all 30 events."""
-    race = _typical_race_minutes()
+    race = RACE_MIN
     starts, clock = {}, 0.0
     for e in EVENTS:
         gender = "men" if e.gender == Gender.MEN else "women"
@@ -290,28 +387,125 @@ def event_start_minutes() -> dict[tuple[str, str], float]:
 EVENT_START_MIN = event_start_minutes()
 
 
+def race_load(event: str) -> float:
+    """Fatigue a race in `event` adds, in units of per_race (a 100 = 1)."""
+    return (int(event.split()[0]) / 100) ** FATIGUE_DISTANCE_EXP
+
+
+# Stage 1 of relays/Skins: Stanford's ACTUAL men's 4x50 Free Relay legs, Skins rounds and
+# Super Skins legs at each meet are added to the fatigue clock as fixed swims (no decisions
+# about them yet). Each is a 50 and adds FIFTY_FATIGUE_FRACTION * per_race of fatigue.
+# None (default) = the distance rule, race_load("50 Free") = 0.71 at exponent 0.5. A number
+# overrides it (1.0 = a full 100's fatigue, the earlier default; 0.38 = fitted from Skins
+# round-to-round slowdowns; 0 = ignore fixed swims).
+FIFTY_FATIGUE_FRACTION: float | None = None
+
+
+def fifty_fraction() -> float:
+    """Fatigue load of one fixed 50 (relay leg / Skins round), in units of per_race."""
+    return race_load("50 Free") if FIFTY_FATIGUE_FRACTION is None else FIFTY_FATIGUE_FRACTION
+
+
+_FIXED_CACHE: dict = {}
+
+
+def fixed_swims(match: str) -> list[tuple[float, str, str, float]]:
+    """[(minute, swimmer, label, load fraction)] for Stanford men's actual relay legs,
+    Skins rounds and Super Skins legs in `match`, in time order. Empty if the fraction is 0.
+
+    Relay leg k starts (k - 1) quarters of a typical relay into the relay. Skins round r
+    starts (r - 1) * (one round + SKINS_ROUND_GAP_MIN) after the Skins start. The fraction
+    is read at call time (fifty_fraction()), so changing FIFTY_FATIGUE_FRACTION or
+    FATIGUE_DISTANCE_EXP changes every caller.
+    """
+    frac = round(fifty_fraction(), 6)
+    if frac == 0:
+        return []
+    if (match, frac) in _FIXED_CACHE:
+        return _FIXED_CACHE[(match, frac)]
+    out = []
+    relay_start, relay_len = EVENT_START_MIN[("men", "4x50 Free Relay")], RACE_MIN[("men", "4x50 Free Relay")]
+    rel = RELAYS_DF[(RELAYS_DF["match"] == match) & (RELAYS_DF["gender"] == "Men")
+                    & (RELAYS_DF["team"] == "Stanford") & (RELAYS_DF["event"] == "4x50 Free Relay")]
+    for r in rel.itertuples(index=False):
+        for k, s in enumerate([r[7], r[8], r[9], r[10]]):  # leg 1..4
+            out.append((relay_start + k * relay_len / 4, s, f"4x50 Free Relay {r.relay}, leg {k + 1}", frac))
+    skins_start, round_len = EVENT_START_MIN[("men", "Skins")], RACE_MIN[("men", "Skins")]
+    sk = CSL_DF[(CSL_DF["match"] == match) & (CSL_DF["gender"] == "men") & (CSL_DF["team"] == "Stanford")
+                & CSL_DF["event"].str.startswith("Skins")]
+    for r in sk.itertuples(index=False):
+        rnd = int(r.event[-2])  # "Skins 50 Free (R3)" -> 3
+        out.append((skins_start + (rnd - 1) * (round_len + SKINS_ROUND_GAP_MIN), r[0],
+                    f"{r.event.removesuffix(f' (R{rnd})')}, round {rnd}", frac))
+    # Super Skins (last event): can't affect any individual event, but each round tires the
+    # swimmers for the next round, which matters when Super Skins is scored
+    for r in super_skins_rounds(match):
+        rnd, legs, minute0 = r
+        for k, s in enumerate(legs):
+            out.append((minute0 + k * RACE_MIN[("men", "Super Skins")] / 4, s, f"Super Skins, round {rnd}, leg {k + 1}", frac))
+    _FIXED_CACHE[(match, frac)] = sorted(out)
+    return _FIXED_CACHE[(match, frac)]
+
+
+def round_start(event: str, rnd: int) -> float:
+    """Start minute of round `rnd` (1-4) of the men's Skins or Super Skins."""
+    return EVENT_START_MIN[("men", event)] + (rnd - 1) * (RACE_MIN[("men", event)] + SKINS_ROUND_GAP_MIN)
+
+
+def super_skins_rounds(match: str) -> list[tuple[int, list[str], float]]:
+    """[(round, [4 leg swimmers], round start minute)] for each Super Skins round a Stanford
+    men's relay actually swam in `match`."""
+    ss = RELAYS_DF[(RELAYS_DF["match"] == match) & (RELAYS_DF["gender"] == "Men")
+                   & (RELAYS_DF["team"] == "Stanford") & (RELAYS_DF["event"] == "Super Skins")]
+    return [(int(r[4]), [r[7], r[8], r[9], r[10]], round_start("Super Skins", int(r[4]))) for r in ss.itertuples(index=False)]
+
+
+def fatigue_at(
+    lineup: list[tuple[str, ...]], queries: list[tuple[float, str]], per_race: float = FATIGUE_PER_RACE,
+    half_life: float = FATIGUE_HALF_LIFE_MIN, fixed: list | None = None,
+) -> list[float]:
+    """Fatigue (time penalty) of each queried (minute, swimmer), from every swim strictly
+    before that minute: the lineup's individual races plus `fixed` swims. Same rule as
+    fatigue_penalties. Used for relay legs and Skins / Super Skins rounds."""
+    timeline = [(m, 0, i, s, 0.0) for i, (m, s) in enumerate(queries)]  # queries go first at equal minutes
+    timeline += [(EVENT_START_MIN[("men", e)], 1, -1, s, race_load(e))
+                 for e, pair in zip(MEN_INDIVIDUAL_EVENTS, lineup) for s in pair]
+    timeline += [(m, 1, -1, s, frac) for m, s, _, frac in (fixed or [])]
+    fatigue: dict[str, tuple[float, float]] = {}
+    out = [0.0] * len(queries)
+    for minute, kind, i, s, frac in sorted(timeline):
+        f, t = fatigue.get(s, (0.0, minute))
+        f *= 0.5 ** ((minute - t) / half_life)
+        if kind == 0:
+            out[i] = f
+        else:
+            fatigue[s] = (f + per_race * frac, minute)
+    return out
+
+
 def fatigue_penalties(
     lineup: list[tuple[str, ...]], per_race: float = FATIGUE_PER_RACE,
-    half_life: float = FATIGUE_HALF_LIFE_MIN,
+    half_life: float = FATIGUE_HALF_LIFE_MIN, fixed: list | None = None,
 ) -> list[dict[str, float]]:
     """For each men's individual event, {swimmer: time penalty} (0.01 = 1% slower).
 
-    Walks the lineup in meet order. For each swimmer: fatigue decays by
-    0.5 ** (minutes since their last race / half_life); the penalty for this race is
-    the fatigue at its start; then the race adds per_race. Relays and Skins swims are
-    not counted (they aren't in the lineup yet).
+    Walks the meet in time order: the lineup's individual races plus any `fixed` swims
+    (fixed_swims(match): relay legs and Skins rounds). For each swimmer: fatigue decays by
+    0.5 ** (minutes since their last swim / half_life); an individual race's penalty is the
+    fatigue at its start, then it adds per_race * race_load(event); a fixed swim adds
+    per_race * its fraction.
     """
+    timeline = [(EVENT_START_MIN[("men", e)], 1, k, s, race_load(e))
+                for k, (e, pair) in enumerate(zip(MEN_INDIVIDUAL_EVENTS, lineup)) for s in pair]
+    timeline += [(minute, 0, -1, s, frac) for minute, s, _, frac in (fixed or [])]
     fatigue: dict[str, tuple[float, float]] = {}  # swimmer -> (fatigue, clock at last update)
-    out = []
-    for event, pair in zip(MEN_INDIVIDUAL_EVENTS, lineup):
-        start = EVENT_START_MIN[("men", event)]
-        penalties = {}
-        for s in pair:
-            f, t = fatigue.get(s, (0.0, start))
-            f *= 0.5 ** ((start - t) / half_life)
-            penalties[s] = f
-            fatigue[s] = (f + per_race, start)
-        out.append(penalties)
+    out: list[dict[str, float]] = [{} for _ in lineup]
+    for minute, is_race, k, s, frac in sorted(timeline):
+        f, t = fatigue.get(s, (0.0, minute))
+        f *= 0.5 ** ((minute - t) / half_life)
+        if is_race:
+            out[k][s] = f
+        fatigue[s] = (f + per_race * frac, minute)
     return out
 
 
@@ -350,31 +544,36 @@ def greedy_lineup(
 
 def fatigue_greedy_lineup(
     times: dict[str, dict[str, float]], per_race: float = FATIGUE_PER_RACE,
-    half_life: float = FATIGUE_HALF_LIFE_MIN,
+    half_life: float = FATIGUE_HALF_LIFE_MIN, fixed: list | None = None,
 ) -> list[tuple[str, ...]]:
     """Fatigue-aware greedy baseline: like greedy_lineup, but ranks swimmers by their
-    expected time including fatigue from its own earlier picks.
+    expected time including fatigue from its own earlier picks and from `fixed` swims
+    (fixed_swims(match): relay legs and Skins rounds).
 
     For each men's individual event in meet order: each eligible swimmer's fatigue decays
-    by 0.5 ** (minutes since their last race / half_life) (same meet clock and rule as
+    by 0.5 ** (minutes since their last swim / half_life) (same meet clock and rule as
     fatigue_penalties); rank by base time * (1 + fatigue); enter the two fastest; each
-    adds per_race to its fatigue. Still one step at a time: it never holds a swimmer back
+    adds per_race * race_load(event) to its fatigue. Still one step at a time: it never holds a swimmer back
     for a later event.
     """
     counts: dict[str, int] = {}
-    fatigue: dict[str, tuple[float, float]] = {}  # swimmer -> (fatigue, clock at last race)
+    fatigue: dict[str, tuple[float, float]] = {}  # swimmer -> (fatigue, clock at last swim)
+    pending = list(fixed or [])  # time-ordered fixed swims not yet applied
+
+    def at(s: str, minute: float) -> float:
+        f, t = fatigue.get(s, (0.0, minute))
+        return f * 0.5 ** ((minute - t) / half_life)
+
     lineup = []
     for event in MEN_INDIVIDUAL_EVENTS:
         start = EVENT_START_MIN[("men", event)]
-
-        def current(s: str) -> float:
-            f, t = fatigue.get(s, (0.0, start))
-            return f * 0.5 ** ((start - t) / half_life)
-
+        while pending and pending[0][0] < start:
+            minute, s, _, frac = pending.pop(0)
+            fatigue[s] = (at(s, minute) + per_race * frac, minute)
         eligible = eligible_swimmers(times, event, counts)
-        picks = sorted(eligible, key=lambda s: times[s][event] * (1 + current(s)))[:2]
+        picks = sorted(eligible, key=lambda s: times[s][event] * (1 + at(s, start)))[:2]
         for s in picks:
-            fatigue[s] = (current(s) + per_race, start)
+            fatigue[s] = (at(s, start) + per_race * race_load(event), start)
             counts[s] = counts.get(s, 0) + 1
         lineup.append(tuple(picks))
     return lineup
@@ -401,7 +600,7 @@ def opponent_entries(match: str) -> dict[str, list[tuple[str, str, float | None]
 
 def simulate_meet(
     stanford_lineup: list[tuple[str, ...]], match: str, times: dict[str, dict[str, float]],
-    n_sims: int = 1000, noise: float = 0.01, fatigue: bool = True,
+    n_sims: int = 1000, noise: float | None = None, fatigue: bool = True,
 ) -> float:
     """Average Stanford men's individual-event points in `match` over `n_sims` simulations.
 
@@ -412,23 +611,26 @@ def simulate_meet(
 
     Stanford swimmers: base time * (1 + fatigue penalty) + noise. A swimmer with no
     base time in an event is treated as a no-show (DNS).
-    Opponents: their actual time in that CSL match + the same noise (no fatigue added:
+    Opponents: their actual time in that CSL match + OPPONENT_NOISE (no fatigue added:
     their actual times already include whatever fatigue they had).
     Each event's n_sims races are scored at once with csl_rules.score_race_batch
     (places, ties, jackpots; identical to score_race race by race).
     """
+    noise = STANFORD_NOISE if noise is None else noise
     opponents = opponent_entries(match)
-    penalties = fatigue_penalties(stanford_lineup) if fatigue else [{} for _ in stanford_lineup]
+    penalties = (fatigue_penalties(stanford_lineup, fixed=fixed_swims(match)) if fatigue
+                 else [{} for _ in stanford_lineup])
     totals = np.zeros(n_sims)
+    day = {s: 1 + rng.normal(0, SWIMMER_DAY_NOISE, n_sims) for p in stanford_lineup for s in p}
     for event, pair, pen in zip(MEN_INDIVIDUAL_EVENT_OBJS, stanford_lineup, penalties):
         cols, teams = [], []
         for s in pair:
             base = times.get(s, {}).get(event.name)
             cols.append(np.full(n_sims, np.nan) if base is None
-                        else base * (1 + pen.get(s, 0.0)) * (1 + rng.normal(0, noise, n_sims)))
+                        else base * (1 + pen.get(s, 0.0)) * day[s] * (1 + rng.normal(0, noise, n_sims)))
             teams.append("Stanford")
         for team, _, t in opponents.get(event.name, []):
-            cols.append(np.full(n_sims, np.nan) if t is None else t * (1 + rng.normal(0, noise, n_sims)))
+            cols.append(np.full(n_sims, np.nan) if t is None else t * (1 + rng.normal(0, OPPONENT_NOISE, n_sims)))
             teams.append(team)
         pts = score_race_batch(teams, np.column_stack(cols), INDIVIDUAL_POINTS, jackpot_threshold(event))
         totals += pts[:, : len(pair)].sum(1)
